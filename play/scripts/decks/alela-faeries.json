@@ -1,0 +1,1758 @@
+{
+ "Academy Ruins": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}{U}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Put target artifact card from your graveyard on top of your library."
+     }
+    ],
+    "text": "{1}{U}, {T}: Put target artifact card from your graveyard on top of your library."
+   }
+  ],
+  "name": "Academy Ruins",
+  "source": "{T}: Add {C}.\n{1}{U}, {T}: Put target artifact card from your graveyard on top of your library.",
+  "status": "auto"
+ },
+ "Adarkar Wastes": {
+  "name": "Adarkar Wastes",
+  "source": "{T}: Add {C}.\n{T}: Add {W} or {U}. This land deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Alela, Artful Provocateur": {
+  "name": "Alela, Artful Provocateur",
+  "source": "Flying, deathtouch, lifelink\nOther creatures you control with flying get +1/+0.\nWhenever you cast an artifact or enchantment spell, create a 1/1 blue Faerie creature token with flying.",
+  "statics": [
+   {
+    "prompt": "Other creatures you control with flying get +1/+0."
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever you cast an artifact or enchantment spell, create a 1/1 blue Faerie creature token with flying."
+     }
+    ],
+    "filter": {
+     "type": "Artifact"
+    },
+    "on": "cast",
+    "text": "Whenever you cast an artifact or enchantment spell, create a 1/1 blue Faerie creature token with flying."
+   }
+  ]
+ },
+ "Alela, Cunning Conqueror": {
+  "name": "Alela, Cunning Conqueror",
+  "source": "Flying\nWhenever you cast your first spell during each opponent's turn, create a 1/1 black Faerie Rogue creature token with flying.\nWhenever one or more Faeries you control deal combat damage to a player, goad target creature that player controls.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever you cast your first spell during each opponent's turn, create a 1/1 black Faerie Rogue creature token with flying."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever you cast your first spell during each opponent's turn, create a 1/1 black Faerie Rogue creature token with flying."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Whenever one or more Faeries you control deal combat damage to a player, goad target creature that player controls."
+     }
+    ],
+    "filter": {
+     "subtype": "Faerie"
+    },
+    "on": "combatDamage",
+    "text": "Whenever one or more Faeries you control deal combat damage to a player, goad target creature that player controls."
+   }
+  ]
+ },
+ "All That Glitters": {
+  "name": "All That Glitters",
+  "source": "Enchant creature\nEnchanted creature gets +1/+1 for each artifact and/or enchantment you control.",
+  "statics": [
+   {
+    "prompt": "Enchanted creature gets +1/+1 for each artifact and/or enchantment you control."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Anointed Procession": {
+  "name": "Anointed Procession",
+  "replace": [
+   {
+    "event": "tokenCreated",
+    "multiply": 2
+   }
+  ],
+  "source": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.",
+  "status": "hand"
+ },
+ "Arcane Sanctum": {
+  "name": "Arcane Sanctum",
+  "source": "This land enters tapped.\n{T}: Add {W}, {U}, or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped."
+   }
+  ]
+ },
+ "Arcane Signet": {
+  "name": "Arcane Signet",
+  "source": "{T}: Add one mana of any color in your commander's color identity.",
+  "status": "auto"
+ },
+ "Azorius Signet": {
+  "name": "Azorius Signet",
+  "source": "{1}, {T}: Add {W}{U}.",
+  "status": "auto"
+ },
+ "Baleful Strix": {
+  "name": "Baleful Strix",
+  "source": "Flying, deathtouch\nWhen this creature enters, draw a card.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, draw a card."
+   }
+  ]
+ },
+ "Bident of Thassa": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}{U}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Creatures your opponents control attack this turn if able."
+     }
+    ],
+    "text": "{1}{U}, {T}: Creatures your opponents control attack this turn if able."
+   }
+  ],
+  "name": "Bident of Thassa",
+  "source": "Whenever a creature you control deals combat damage to a player, you may draw a card.\n{1}{U}, {T}: Creatures your opponents control attack this turn if able.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true
+    },
+    "on": "combatDamage",
+    "optional": true,
+    "text": "Whenever a creature you control deals combat damage to a player, you may draw a card."
+   }
+  ]
+ },
+ "Bitterbloom Bearer": {
+  "name": "Bitterbloom Bearer",
+  "source": "Flash\nFlying\nAt the beginning of your upkeep, you lose 1 life and create a 1/1 blue and black Faerie creature token with flying.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "loseLife": 1
+     },
+     {
+      "token": {
+       "kw": [
+        "Flying"
+       ],
+       "n": 1,
+       "name": "Faerie",
+       "power": 1,
+       "toughness": 1,
+       "types": [
+        "Creature",
+        "Faerie"
+       ]
+      }
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, you lose 1 life and create a 1/1 blue and black Faerie creature token with flying."
+   }
+  ]
+ },
+ "Bitterblossom": {
+  "name": "Bitterblossom",
+  "source": "At the beginning of your upkeep, you lose 1 life and create a 1/1 black Faerie Rogue creature token with flying.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "loseLife": 1
+     },
+     {
+      "token": {
+       "kw": [
+        "Flying"
+       ],
+       "n": 1,
+       "name": "Faerie Rogue",
+       "power": 1,
+       "toughness": 1,
+       "types": [
+        "Creature",
+        "Faerie",
+        "Rogue"
+       ]
+      }
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, you lose 1 life and create a 1/1 black Faerie Rogue creature token with flying."
+   }
+  ]
+ },
+ "Black Market Connections": {
+  "name": "Black Market Connections",
+  "source": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life. (It is every creature type.)",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life."
+     }
+    ],
+    "limit": "once-per-turn",
+    "on": "beginMain",
+    "text": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life."
+   }
+  ]
+ },
+ "Blind Obedience": {
+  "name": "Blind Obedience",
+  "notes": "Extort drains every opponent still in: you gain 1 per opponent (count:opponents, the dummy's opponent count). The dummy's single life total loses 1. 'Opponents' artifacts and creatures enter tapped' is opponent-only.",
+  "source": "Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.)\nArtifacts and creatures your opponents control enter tapped.",
+  "status": "hand",
+  "triggers": [
+   {
+    "cost": {
+     "mana": "{W/B}"
+    },
+    "do": [
+     {
+      "oppLoseLife": 1
+     },
+     {
+      "gainLife": "count:opponents"
+     }
+    ],
+    "on": "cast",
+    "text": "Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.)"
+   }
+  ]
+ },
+ "Brazen Borrower // Petty Theft": {
+  "name": "Brazen Borrower // Petty Theft",
+  "source": "Flash\nFlying\nThis creature can block only creatures with flying.",
+  "statics": [
+   {
+    "prompt": "Brazen Borrower can block only creatures with flying."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Caves of Koilos": {
+  "name": "Caves of Koilos",
+  "source": "{T}: Add {C}.\n{T}: Add {W} or {B}. This land deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Command Tower": {
+  "name": "Command Tower",
+  "source": "{T}: Add one mana of any color in your commander's color identity.",
+  "status": "auto"
+ },
+ "Counterspell": {
+  "name": "Counterspell",
+  "notes": "Silent: countering only matters against an opponent's spell (the dummy casts nothing).",
+  "source": "Counter target spell.",
+  "status": "hand"
+ },
+ "Cyclonic Rift": {
+  "name": "Cyclonic Rift",
+  "notes": "Only hits permanents you don't control; the dummy has none (overload likewise).",
+  "source": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+  "spell": [
+   {
+    "bounce": {
+     "target": "opponent"
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Darksteel Mutation": {
+  "name": "Darksteel Mutation",
+  "source": "Enchant creature\nEnchanted creature is an Insect artifact creature with base power and toughness 0/1 and has indestructible, and it loses all other abilities, card types, and creature types.",
+  "statics": [
+   {
+    "prompt": "Enchanted creature is an Insect artifact creature with base power and toughness 0/1 and has indestructible, and it loses all other abilities, card types, and creature types."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Demonic Tutor": {
+  "name": "Demonic Tutor",
+  "source": "Search your library for a card, put that card into your hand, then shuffle.",
+  "spell": [
+   {
+    "prompt": "Search your library for a card, put that card into your hand, then shuffle."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Deserted Beach": {
+  "name": "Deserted Beach",
+  "source": "This land enters tapped unless you control two or more other lands.\n{T}: Add {W} or {U}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "landsGe": 3
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control two or more other lands."
+   }
+  ]
+ },
+ "Dimir Signet": {
+  "name": "Dimir Signet",
+  "source": "{1}, {T}: Add {U}{B}.",
+  "status": "auto"
+ },
+ "Distant Melody": {
+  "name": "Distant Melody",
+  "source": "Choose a creature type. Draw a card for each permanent you control of that type.",
+  "spell": [
+   {
+    "prompt": "Choose a creature type."
+   },
+   {
+    "prompt": "Draw a card for each permanent you control of that type."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Dovin's Veto": {
+  "name": "Dovin's Veto",
+  "notes": "Counters an opponent's spell; the goldfish casts none. Silent on purpose.",
+  "source": "This spell can't be countered.\nCounter target noncreature spell.",
+  "status": "hand"
+ },
+ "Drowned Catacomb": {
+  "name": "Drowned Catacomb",
+  "source": "This land enters tapped unless you control an Island or a Swamp.\n{T}: Add {U} or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "youControl": {
+          "subtype": [
+           "Island",
+           "Swamp"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control an Island or a Swamp."
+   }
+  ]
+ },
+ "Enduring Curiosity": {
+  "name": "Enduring Curiosity",
+  "source": "Flash\nWhenever a creature you control deals combat damage to a player, draw a card.\nWhen Enduring Curiosity dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.)",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true
+    },
+    "on": "combatDamage",
+    "text": "Whenever a creature you control deals combat damage to a player, draw a card."
+   },
+   {
+    "do": [
+     {
+      "prompt": "When Enduring Curiosity dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment."
+     }
+    ],
+    "on": "dies",
+    "self": true,
+    "text": "When Enduring Curiosity dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment."
+   }
+  ]
+ },
+ "Esper Sentinel": {
+  "name": "Esper Sentinel",
+  "source": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power."
+   }
+  ]
+ },
+ "Etchings of the Chosen": {
+  "activated": [
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "{1}, Sacrifice a creature of the chosen type: Target creature you control gains indestructible until end of turn."
+     }
+    ],
+    "text": "{1}, Sacrifice a creature of the chosen type: Target creature you control gains indestructible until end of turn."
+   }
+  ],
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Etchings of the Chosen",
+  "source": "As this enchantment enters, choose a creature type.\nCreatures you control of the chosen type get +1/+1.\n{1}, Sacrifice a creature of the chosen type: Target creature you control gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+  "statics": [
+   {
+    "filter": {
+     "subtype": "$chosen"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Creatures you control of the chosen type get +1/+1."
+   }
+  ],
+  "status": "auto"
+ },
+ "Etherium Sculptor": {
+  "name": "Etherium Sculptor",
+  "source": "Artifact spells you cast cost {1} less to cast.",
+  "statics": [
+   {
+    "prompt": "Artifact spells you cast cost {1} less to cast."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Exotic Orchard": {
+  "name": "Exotic Orchard",
+  "source": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+  "status": "auto"
+ },
+ "Faerie Mastermind": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{3}{U}"
+    },
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "label": "Draw",
+    "text": "{3}{U}: Each player draws a card."
+   }
+  ],
+  "name": "Faerie Mastermind",
+  "notes": "The dummy never draws, so the second-card trigger never fires and its own draw is irrelevant.",
+  "source": "Flash\nFlying\nWhenever an opponent draws their second card each turn, you draw a card.\n{3}{U}: Each player draws a card.",
+  "status": "hand"
+ },
+ "Favorable Winds": {
+  "name": "Favorable Winds",
+  "source": "Creatures you control with flying get +1/+1.",
+  "statics": [
+   {
+    "prompt": "Creatures you control with flying get +1/+1."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Fellwar Stone": {
+  "name": "Fellwar Stone",
+  "source": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+  "status": "auto"
+ },
+ "Fierce Guardianship": {
+  "altCost": {
+   "free": true,
+   "if": {
+    "commanderOnBf": true
+   }
+  },
+  "name": "Fierce Guardianship",
+  "notes": "Silent: countering only matters against an opponent's spell (the dummy casts nothing). Free with your commander out.",
+  "source": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+  "status": "hand"
+ },
+ "Flooded Strand": {
+  "activated": [
+   {
+    "cost": {
+     "life": 1,
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "ramp": {
+       "filter": {
+        "land": true,
+        "subtype": [
+         "Plains",
+         "Island"
+        ]
+       },
+       "tapped": false
+      }
+     }
+    ],
+    "label": "Fetch",
+    "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle."
+   }
+  ],
+  "name": "Flooded Strand",
+  "notes": "Finds any land with the Plains or Island type (basics and duals); it enters untapped.",
+  "source": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle.",
+  "status": "hand"
+ },
+ "Flowering of the White Tree": {
+  "name": "Flowering of the White Tree",
+  "source": "Legendary creatures you control get +2/+1 and have ward {1}.\nNonlegendary creatures you control get +1/+1.",
+  "statics": [
+   {
+    "filter": {
+     "legendary": true
+    },
+    "kw": [
+     "Ward"
+    ],
+    "p": 2,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Legendary creatures you control get +2/+1 and have ward {1}."
+   },
+   {
+    "filter": {
+     "legendary": false
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Nonlegendary creatures you control get +1/+1."
+   }
+  ],
+  "status": "hand"
+ },
+ "Ghostly Prison": {
+  "name": "Ghostly Prison",
+  "notes": "Only taxes an opponent's attacks; the dummy never attacks.",
+  "source": "Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.",
+  "status": "hand"
+ },
+ "Glacial Fortress": {
+  "name": "Glacial Fortress",
+  "source": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "youControl": {
+          "subtype": [
+           "Plains",
+           "Island"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control a Plains or an Island."
+   }
+  ]
+ },
+ "Godless Shrine": {
+  "name": "Godless Shrine",
+  "source": "({T}: Add {W} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "As Godless Shrine enters, you may pay 2 life. If you don't, it enters tapped."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+   }
+  ]
+ },
+ "Hall of Heliod's Generosity": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}{W}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Put target enchantment card from your graveyard on top of your library."
+     }
+    ],
+    "text": "{1}{W}, {T}: Put target enchantment card from your graveyard on top of your library."
+   }
+  ],
+  "name": "Hall of Heliod's Generosity",
+  "source": "{T}: Add {C}.\n{1}{W}, {T}: Put target enchantment card from your graveyard on top of your library.",
+  "status": "auto"
+ },
+ "Hallowed Fountain": {
+  "name": "Hallowed Fountain",
+  "source": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "As Hallowed Fountain enters, you may pay 2 life. If you don't, it enters tapped."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+   }
+  ]
+ },
+ "High Fae Trickster": {
+  "name": "High Fae Trickster",
+  "source": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+  "statics": [
+   {
+    "prompt": "You may cast spells as though they had flash."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Idyllic Tutor": {
+  "name": "Idyllic Tutor",
+  "source": "Search your library for an enchantment card, reveal it, put it into your hand, then shuffle.",
+  "spell": [
+   {
+    "prompt": "Search your library for an enchantment card, reveal it, put it into your hand, then shuffle."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Intangible Virtue": {
+  "name": "Intangible Virtue",
+  "source": "Creature tokens you control get +1/+1 and have vigilance.",
+  "statics": [
+   {
+    "filter": {
+     "creature": true
+    },
+    "kw": [
+     "Vigilance"
+    ],
+    "p": 1,
+    "scope": "tokens-you-control",
+    "t": 1,
+    "text": "Creature tokens you control get +1/+1 and have vigilance."
+   }
+  ],
+  "status": "auto"
+ },
+ "Island": {
+  "name": "Island",
+  "source": "({T}: Add {U}.)",
+  "status": "auto"
+ },
+ "Isolated Chapel": {
+  "name": "Isolated Chapel",
+  "source": "This land enters tapped unless you control a Plains or a Swamp.\n{T}: Add {W} or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "youControl": {
+          "subtype": [
+           "Plains",
+           "Swamp"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control a Plains or a Swamp."
+   }
+  ]
+ },
+ "Kindred Discovery": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Kindred Discovery",
+  "source": "As this enchantment enters, choose a creature type.\nWhenever a creature you control of the chosen type enters or attacks, draw a card.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "subtype": "$chosen"
+    },
+    "on": "enters",
+    "text": "Whenever a creature you control of the chosen type enters or attacks, draw a card."
+   },
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "subtype": "$chosen"
+    },
+    "on": "attacks",
+    "text": "Whenever a creature you control of the chosen type enters or attacks, draw a card."
+   }
+  ]
+ },
+ "Kindred Dominance": {
+  "name": "Kindred Dominance",
+  "source": "Choose a creature type. Destroy all creatures that aren't of the chosen type.",
+  "spell": [
+   {
+    "prompt": "Choose a creature type."
+   },
+   {
+    "prompt": "Destroy all creatures that aren't of the chosen type."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Lightning Greaves": {
+  "activated": [
+   {
+    "cost": {},
+    "do": [
+     {
+      "attach": {}
+     }
+    ],
+    "label": "Equip",
+    "limit": "sorcery-speed",
+    "text": "Equip {0}"
+   }
+  ],
+  "name": "Lightning Greaves",
+  "notes": "Equip attaches it; the attached creature has haste and shroud.",
+  "source": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+  "statics": [
+   {
+    "kw": [
+     "Haste",
+     "Shroud"
+    ],
+    "scope": "attached",
+    "text": "Equipped creature has haste and shroud."
+   },
+   {
+    "p": {
+     "of": "this",
+     "stat": "counters.hone"
+    },
+    "scope": "attached",
+    "text": "Each hone counter on an Equipment grants +1/+0 to equipped creature."
+   }
+  ],
+  "status": "hand"
+ },
+ "Marsh Flats": {
+  "activated": [
+   {
+    "cost": {
+     "life": 1,
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+     }
+    ],
+    "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+   }
+  ],
+  "name": "Marsh Flats",
+  "source": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle.",
+  "status": "auto"
+ },
+ "Morphic Pool": {
+  "name": "Morphic Pool",
+  "source": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you have two or more opponents."
+   }
+  ]
+ },
+ "Mystic Remora": {
+  "name": "Mystic Remora",
+  "notes": "The dummy never casts spells, so the draw trigger never fires.",
+  "source": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "counters": {
+       "kind": "age",
+       "n": 1,
+       "target": "self"
+      }
+     },
+     {
+      "choice": {
+       "options": [
+        {
+         "do": [],
+         "label": "Pay {1} per age counter (tap the mana yourself)"
+        },
+        {
+         "do": [
+          {
+           "sacrifice": {
+            "target": "self"
+           }
+          }
+         ],
+         "label": "Sacrifice it"
+        }
+       ],
+       "text": "Cumulative upkeep {1}: pay {1} for each age counter or sacrifice it."
+      }
+     }
+    ],
+    "on": "upkeep",
+    "text": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)"
+   }
+  ]
+ },
+ "Obyra, Dreaming Duelist": {
+  "name": "Obyra, Dreaming Duelist",
+  "source": "Flash\nFlying\nWhenever another Faerie you control enters, each opponent loses 1 life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "oppLoseLife": 1
+     }
+    ],
+    "filter": {
+     "other": true,
+     "subtype": "Faerie"
+    },
+    "on": "enters",
+    "text": "Whenever another Faerie you control enters, each opponent loses 1 life."
+   }
+  ]
+ },
+ "Ornithopter of Paradise": {
+  "name": "Ornithopter of Paradise",
+  "source": "Flying\n{T}: Add one mana of any color.",
+  "status": "auto"
+ },
+ "Orzhov Signet": {
+  "name": "Orzhov Signet",
+  "source": "{1}, {T}: Add {W}{B}.",
+  "status": "auto"
+ },
+ "Path to Exile": {
+  "name": "Path to Exile",
+  "notes": "Goldfish: the dummy has no creatures; the useful mode is your own creature for a land. The search may find nothing.",
+  "source": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "creature-you-control"
+         }
+        },
+        {
+         "ramp": {
+          "filter": "basic",
+          "n": 1,
+          "tapped": true
+         }
+        }
+       ],
+       "label": "One of my creatures (I may search for a basic land)"
+      },
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's creature (the dummy has none)"
+      }
+     ],
+     "text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle."
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Petty Theft": {
+  "name": "Petty Theft",
+  "source": "Return target nonland permanent an opponent controls to its owner's hand.",
+  "spell": [
+   {
+    "prompt": "Return target nonland permanent an opponent controls to its owner's hand."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Phyrexian Arena": {
+  "name": "Phyrexian Arena",
+  "source": "At the beginning of your upkeep, you draw a card and lose 1 life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     },
+     {
+      "loseLife": 1
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, you draw a card and lose 1 life."
+   }
+  ]
+ },
+ "Plains": {
+  "name": "Plains",
+  "source": "({T}: Add {W}.)",
+  "status": "auto"
+ },
+ "Polluted Delta": {
+  "activated": [
+   {
+    "cost": {
+     "life": 1,
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "ramp": {
+       "filter": {
+        "land": true,
+        "subtype": [
+         "Island",
+         "Swamp"
+        ]
+       },
+       "tapped": false
+      }
+     }
+    ],
+    "label": "Fetch",
+    "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle."
+   }
+  ],
+  "name": "Polluted Delta",
+  "notes": "Finds any land with the Island or Swamp type (basics and duals); it enters untapped.",
+  "source": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle.",
+  "status": "hand"
+ },
+ "Prairie Stream": {
+  "name": "Prairie Stream",
+  "source": "({T}: Add {W} or {U}.)\nThis land enters tapped unless you control two or more basic lands.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "youControl": {
+          "basic": true,
+          "countGe": 2,
+          "land": true
+         }
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control two or more basic lands."
+   }
+  ]
+ },
+ "Propaganda": {
+  "name": "Propaganda",
+  "notes": "Taxes an opponent's attacks; the goldfish never attacks. Silent on purpose.",
+  "source": "Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.",
+  "status": "hand"
+ },
+ "Raffine's Tower": {
+  "name": "Raffine's Tower",
+  "source": "({T}: Add {W}, {U}, or {B}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped."
+   }
+  ]
+ },
+ "Reconnaissance Mission": {
+  "name": "Reconnaissance Mission",
+  "source": "Whenever a creature you control deals combat damage to a player, you may draw a card.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true
+    },
+    "on": "combatDamage",
+    "optional": true,
+    "text": "Whenever a creature you control deals combat damage to a player, you may draw a card."
+   }
+  ]
+ },
+ "Reliquary Tower": {
+  "name": "Reliquary Tower",
+  "source": "You have no maximum hand size.\n{T}: Add {C}.",
+  "statics": [
+   {
+    "noMaxHand": true,
+    "text": "You have no maximum hand size."
+   }
+  ],
+  "status": "hand"
+ },
+ "Rhystic Study": {
+  "name": "Rhystic Study",
+  "notes": "The dummy never casts spells, so it never triggers.",
+  "source": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+  "status": "hand"
+ },
+ "Roaming Throne": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Roaming Throne",
+  "source": "Ward {2}\nAs this creature enters, choose a creature type.\nThis creature is the chosen type in addition to its other types.\nIf a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time.",
+  "statics": [
+   {
+    "prompt": "Roaming Throne is the chosen type in addition to its other types."
+   },
+   {
+    "prompt": "If a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Scion of Oona": {
+  "name": "Scion of Oona",
+  "source": "Flash\nFlying\nOther Faerie creatures you control get +1/+1.\nOther Faeries you control have shroud. (They can't be the targets of spells or abilities.)",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Faerie"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Faerie creatures you control get +1/+1."
+   },
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Faerie"
+    },
+    "kw": [
+     "Shroud"
+    ],
+    "scope": "creatures-you-control",
+    "text": "Other Faeries you control have shroud."
+   }
+  ],
+  "status": "auto"
+ },
+ "Sea of Clouds": {
+  "name": "Sea of Clouds",
+  "source": "This land enters tapped unless you have two or more opponents.\n{T}: Add {W} or {U}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you have two or more opponents."
+   }
+  ]
+ },
+ "Sensei's Divining Top": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}"
+    },
+    "do": [
+     {
+      "prompt": "Look at the top three cards of your library, then put them back in any order."
+     }
+    ],
+    "text": "{1}: Look at the top three cards of your library, then put them back in any order."
+   },
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Draw a card, then put Sensei's Divining Top on top of its owner's library."
+     }
+    ],
+    "text": "{T}: Draw a card, then put this artifact on top of its owner's library."
+   }
+  ],
+  "name": "Sensei's Divining Top",
+  "source": "{1}: Look at the top three cards of your library, then put them back in any order.\n{T}: Draw a card, then put this artifact on top of its owner's library.",
+  "status": "auto"
+ },
+ "Sephara, Sky's Blade": {
+  "altCost": {
+   "cost": "{W}",
+   "if": {
+    "countGe": 4,
+    "youControl": {
+     "creature": true,
+     "keyword": "Flying",
+     "untapped": true
+    }
+   }
+  },
+  "name": "Sephara, Sky's Blade",
+  "notes": "The engine uses the alternative cost automatically whenever you control four untapped flyers as you cast her; the four flyers are then tapped (you pick).",
+  "source": "You may pay {W} and tap four untapped creatures you control with flying rather than pay this spell's mana cost.\nFlying, lifelink\nOther creatures you control with flying have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+  "statics": [
+   {
+    "filter": {
+     "keyword": "Flying"
+    },
+    "kw": [
+     "Indestructible"
+    ],
+    "scope": "other-creatures-you-control",
+    "text": "Other creatures you control with flying have indestructible."
+   }
+  ],
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": {
+        "n": 4,
+        "pick": {
+         "creature": true,
+         "keyword": "Flying",
+         "untapped": true
+        }
+       }
+      }
+     }
+    ],
+    "if": {
+     "countGe": 4,
+     "youControl": {
+      "creature": true,
+      "keyword": "Flying",
+      "untapped": true
+     }
+    },
+    "on": "cast",
+    "self": true,
+    "text": "You may pay {W} and tap four untapped creatures you control with flying rather than pay this spell's mana cost."
+   }
+  ]
+ },
+ "Skullclamp": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}"
+    },
+    "do": [
+     {
+      "attach": {}
+     }
+    ],
+    "label": "Equip",
+    "limit": "sorcery-speed",
+    "text": "Equip {1}"
+   }
+  ],
+  "name": "Skullclamp",
+  "source": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+  "statics": [
+   {
+    "p": 1,
+    "scope": "attached",
+    "t": -1,
+    "text": "Equipped creature gets +1/-1."
+   },
+   {
+    "p": {
+     "of": "this",
+     "stat": "counters.hone"
+    },
+    "scope": "attached",
+    "text": "Each hone counter on an Equipment grants +1/+0 to equipped creature."
+   }
+  ],
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 2
+     }
+    ],
+    "filter": {
+     "attachedToThis": true
+    },
+    "on": "dies",
+    "text": "Whenever equipped creature dies, draw two cards."
+   }
+  ]
+ },
+ "Smothering Tithe": {
+  "name": "Smothering Tithe",
+  "notes": "Triggers only when an opponent draws (the dummy never does): silent on purpose.",
+  "source": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "status": "hand"
+ },
+ "Sol Ring": {
+  "name": "Sol Ring",
+  "source": "{T}: Add {C}{C}.",
+  "status": "auto"
+ },
+ "Spell Stutter": {
+  "name": "Spell Stutter",
+  "source": "Counter target spell unless its controller pays {2} plus an additional {1} for each Faerie you control.",
+  "spell": [
+   {
+    "prompt": "Counter target spell unless its controller pays {2} plus an additional {1} for each Faerie you control."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Spellstutter Sprite": {
+  "name": "Spellstutter Sprite",
+  "source": "Flash\nFlying\nWhen this creature enters, counter target spell with mana value X or less, where X is the number of Faeries you control.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Counter target spell with mana value X or less, where X is the number of Faeries you control."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, counter target spell with mana value X or less, where X is the number of Faeries you control."
+   }
+  ]
+ },
+ "Supreme Verdict": {
+  "name": "Supreme Verdict",
+  "notes": "'Can't be countered' never matters against the dummy.",
+  "source": "This spell can't be countered.\nDestroy all creatures.",
+  "spell": [
+   {
+    "destroy": {
+     "target": {
+      "each": {
+       "creature": true
+      }
+     }
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Swamp": {
+  "name": "Swamp",
+  "source": "({T}: Add {B}.)",
+  "status": "auto"
+ },
+ "Swan Song": {
+  "name": "Swan Song",
+  "notes": "Silent on purpose: a counterspell, and the dummy casts no spells.",
+  "source": "Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.",
+  "status": "hand"
+ },
+ "Swiftfoot Boots": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}"
+    },
+    "do": [
+     {
+      "attach": {}
+     }
+    ],
+    "label": "Equip",
+    "limit": "sorcery-speed",
+    "text": "Equip {1}"
+   }
+  ],
+  "name": "Swiftfoot Boots",
+  "notes": "Equip attaches it; the attached creature has hexproof and haste.",
+  "source": "Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control. It can attack and {T} no matter when it came under your control.)\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+  "statics": [
+   {
+    "kw": [
+     "Hexproof",
+     "Haste"
+    ],
+    "scope": "attached",
+    "text": "Equipped creature has hexproof and haste."
+   }
+  ],
+  "status": "hand"
+ },
+ "Swords to Plowshares": {
+  "name": "Swords to Plowshares",
+  "source": "Exile target creature. Its controller gains life equal to its power.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's creature (the dummy has none)"
+      },
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "creature-you-control"
+         }
+        },
+        {
+         "gainLife": {
+          "of": "target",
+          "stat": "power"
+         }
+        }
+       ],
+       "label": "One of my creatures"
+      }
+     ],
+     "text": "Exile target creature. Its controller gains life equal to its power."
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Talion, the Kindly Lord": {
+  "name": "Talion, the Kindly Lord",
+  "source": "Flying\nAs Talion enters, choose a number between 1 and 10.\nWhenever an opponent casts a spell with mana value, power, or toughness equal to the chosen number, that player loses 2 life and you draw a card.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "As Talion enters, choose a number between 1 and 10."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As Talion enters, choose a number between 1 and 10."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent casts a spell with mana value, power, or toughness equal to the chosen number, that player loses 2 life and you draw a card."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent casts a spell with mana value, power, or toughness equal to the chosen number, that player loses 2 life and you draw a card."
+   }
+  ]
+ },
+ "Talisman of Dominance": {
+  "name": "Talisman of Dominance",
+  "source": "{T}: Add {C}.\n{T}: Add {U} or {B}. This artifact deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Talisman of Hierarchy": {
+  "name": "Talisman of Hierarchy",
+  "source": "{T}: Add {C}.\n{T}: Add {W} or {B}. This artifact deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Talisman of Progress": {
+  "name": "Talisman of Progress",
+  "source": "{T}: Add {C}.\n{T}: Add {W} or {U}. This artifact deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Teferi's Protection": {
+  "name": "Teferi's Protection",
+  "notes": "Silent apart from exiling itself: life lock, protection and phasing only matter against an opponent.",
+  "source": "Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)\nExile Teferi's Protection.",
+  "spell": [
+   {
+    "exileFromGy": {
+     "filter": {
+      "name": "Teferi's Protection"
+     },
+     "n": 1
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Teferi, Time Raveler": {
+  "activated": [
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "+1: Until your next turn, you may cast sorcery spells as though they had flash."
+     }
+    ],
+    "text": "+1: Until your next turn, you may cast sorcery spells as though they had flash."
+   },
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "−3: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card."
+     }
+    ],
+    "text": "−3: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card."
+   }
+  ],
+  "name": "Teferi, Time Raveler",
+  "source": "Each opponent can cast spells only any time they could cast a sorcery.\n+1: Until your next turn, you may cast sorcery spells as though they had flash.\n−3: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card.",
+  "statics": [
+   {
+    "prompt": "Each opponent can cast spells only any time they could cast a sorcery."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Tegwyll, Duke of Splendor": {
+  "name": "Tegwyll, Duke of Splendor",
+  "source": "Flying, deathtouch\nOther Faeries you control get +1/+1.\nWhenever another Faerie you control dies, you draw a card and you lose 1 life.",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Faerie"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Faeries you control get +1/+1."
+   }
+  ],
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     },
+     {
+      "loseLife": 1
+     }
+    ],
+    "filter": {
+     "other": true,
+     "subtype": "Faerie"
+    },
+    "on": "dies",
+    "text": "Whenever another Faerie you control dies, you draw a card and you lose 1 life."
+   }
+  ]
+ },
+ "The Reality Chip": {
+  "name": "The Reality Chip",
+  "source": "You may look at the top card of your library any time.\nAs long as The Reality Chip is attached to a creature, you may play lands and cast spells from the top of your library.\nReconfigure {2}{U} ({2}{U}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
+  "statics": [
+   {
+    "prompt": "You may look at the top card of your library any time."
+   },
+   {
+    "prompt": "As long as The Reality Chip is attached to a creature, you may play lands and cast spells from the top of your library."
+   },
+   {
+    "prompt": "Reconfigure {2}{U}"
+   }
+  ],
+  "status": "prompt"
+ },
+ "Thought Vessel": {
+  "name": "Thought Vessel",
+  "source": "You have no maximum hand size.\n{T}: Add {C}.",
+  "statics": [
+   {
+    "noMaxHand": true,
+    "text": "You have no maximum hand size."
+   }
+  ],
+  "status": "hand"
+ },
+ "Vault of Champions": {
+  "name": "Vault of Champions",
+  "source": "This land enters tapped unless you have two or more opponents.\n{T}: Add {W} or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you have two or more opponents."
+   }
+  ]
+ },
+ "Watery Grave": {
+  "name": "Watery Grave",
+  "source": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "choice": {
+       "options": [
+        {
+         "do": [
+          {
+           "loseLife": 2
+          }
+         ],
+         "label": "Pay 2 life (untapped)"
+        },
+        {
+         "do": [
+          {
+           "tap": {
+            "target": "self"
+           }
+          }
+         ],
+         "label": "Don't pay (enters tapped)"
+        }
+       ],
+       "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2039 @@
+{
+ "Anguished Unmaking": {
+  "name": "Anguished Unmaking",
+  "source": "Exile target nonland permanent. You lose 3 life.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's permanent (the dummy has none)"
+      },
+      {
+       "do": [
+        {
+         "exile": {
+          "target": {
+           "pick": {
+            "nonland": true
+           }
+          }
+         }
+        }
+       ],
+       "label": "One of my permanents"
+      }
+     ],
+     "text": "Exile target nonland permanent."
+    }
+   },
+   {
+    "loseLife": 3
+   }
+  ],
+  "status": "hand"
+ },
+ "Anointed Procession": {
+  "name": "Anointed Procession",
+  "replace": [
+   {
+    "event": "tokenCreated",
+    "multiply": 2
+   }
+  ],
+  "source": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.",
+  "status": "hand"
+ },
+ "Arcane Signet": {
+  "name": "Arcane Signet",
+  "source": "{T}: Add one mana of any color in your commander's color identity.",
+  "status": "auto"
+ },
+ "Arid Mesa": {
+  "activated": [
+   {
+    "cost": {
+     "life": 1,
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "ramp": {
+       "filter": {
+        "land": true,
+        "subtype": [
+         "Mountain",
+         "Plains"
+        ]
+       },
+       "tapped": false
+      }
+     }
+    ],
+    "label": "Fetch",
+    "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle."
+   }
+  ],
+  "name": "Arid Mesa",
+  "notes": "Finds any land with the Mountain or Plains type (basics and duals); it enters untapped.",
+  "source": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle.",
+  "status": "hand"
+ },
+ "Black Market Connections": {
+  "name": "Black Market Connections",
+  "source": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life. (It is every creature type.)",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life."
+     }
+    ],
+    "limit": "once-per-turn",
+    "on": "beginMain",
+    "text": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life."
+   }
+  ]
+ },
+ "Blade of the Bloodchief": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}"
+    },
+    "do": [
+     {
+      "attach": {}
+     }
+    ],
+    "label": "Equip",
+    "limit": "sorcery-speed",
+    "text": "Equip {1}"
+   }
+  ],
+  "name": "Blade of the Bloodchief",
+  "source": "Whenever a creature dies, put a +1/+1 counter on equipped creature. If equipped creature is a Vampire, put two +1/+1 counters on it instead.\nEquip {1}",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever a creature dies, put a +1/+1 counter on equipped creature. If equipped creature is a Vampire, put two +1/+1 counters on it instead."
+     }
+    ],
+    "filter": {
+     "creature": true
+    },
+    "on": "dies",
+    "text": "Whenever a creature dies, put a +1/+1 counter on equipped creature. If equipped creature is a Vampire, put two +1/+1 counters on it instead."
+   }
+  ]
+ },
+ "Blood Artist": {
+  "name": "Blood Artist",
+  "source": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life."
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "other": true
+    },
+    "on": "dies",
+    "text": "Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life."
+   }
+  ]
+ },
+ "Blood Crypt": {
+  "name": "Blood Crypt",
+  "source": "({T}: Add {B} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "choice": {
+       "options": [
+        {
+         "do": [
+          {
+           "loseLife": 2
+          }
+         ],
+         "label": "Pay 2 life (untapped)"
+        },
+        {
+         "do": [
+          {
+           "tap": {
+            "target": "self"
+           }
+          }
+         ],
+         "label": "Don't pay (enters tapped)"
+        }
+       ],
+       "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+   }
+  ]
+ },
+ "Bloodletter of Aclazotz": {
+  "name": "Bloodletter of Aclazotz",
+  "source": "Flying\nIf an opponent would lose life during your turn, they lose twice that much life instead. (Damage causes loss of life.)",
+  "statics": [
+   {
+    "prompt": "If an opponent would lose life during your turn, they lose twice that much life instead."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Bloodline Keeper // Lord of Lineage": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "token": {
+       "kw": [
+        "Flying"
+       ],
+       "n": 1,
+       "name": "Vampire",
+       "power": 2,
+       "toughness": 2,
+       "types": [
+        "Creature",
+        "Vampire"
+       ]
+      }
+     }
+    ],
+    "text": "{T}: Create a 2/2 black Vampire creature token with flying."
+   },
+   {
+    "cost": {
+     "mana": "{B}"
+    },
+    "do": [
+     {
+      "prompt": "Transform Bloodline Keeper."
+     }
+    ],
+    "text": "{B}: Transform this creature. Activate only if you control five or more Vampires."
+   }
+  ],
+  "name": "Bloodline Keeper // Lord of Lineage",
+  "notes": "{B}: Activate only if you control five or more Vampires.",
+  "source": "Flying\n{T}: Create a 2/2 black Vampire creature token with flying.\n{B}: Transform this creature. Activate only if you control five or more Vampires.",
+  "status": "auto"
+ },
+ "Bloodstained Mire": {
+  "activated": [
+   {
+    "cost": {
+     "life": 1,
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "ramp": {
+       "filter": {
+        "land": true,
+        "subtype": [
+         "Swamp",
+         "Mountain"
+        ]
+       },
+       "tapped": false
+      }
+     }
+    ],
+    "label": "Fetch",
+    "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle."
+   }
+  ],
+  "name": "Bloodstained Mire",
+  "notes": "Finds any land with the Swamp or Mountain type (basics and duals); it enters untapped.",
+  "source": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",
+  "status": "hand"
+ },
+ "Bloodthirsty Conqueror": {
+  "name": "Bloodthirsty Conqueror",
+  "source": "Flying, deathtouch\nWhenever an opponent loses life, you gain that much life. (Damage causes loss of life.)",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent loses life, you gain that much life."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent loses life, you gain that much life."
+   }
+  ]
+ },
+ "Bojuka Bog": {
+  "name": "Bojuka Bog",
+  "source": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped."
+   },
+   {
+    "do": [
+     {
+      "choice": {
+       "options": [
+        {
+         "do": [],
+         "label": "Opponent's graveyard (goldfish: empty)"
+        },
+        {
+         "do": [
+          {
+           "exileFromGy": {
+            "n": "count:cards-in-graveyard"
+           }
+          }
+         ],
+         "label": "My graveyard"
+        }
+       ],
+       "text": "Exile target player's graveyard."
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this land enters, exile target player's graveyard."
+   }
+  ]
+ },
+ "Bolas's Citadel": {
+  "activated": [
+   {
+    "cost": {
+     "sac": {
+      "filter": {
+       "nonland": true
+      },
+      "n": 10
+     },
+     "tap": true
+    },
+    "do": [
+     {
+      "oppLoseLife": 10
+     }
+    ],
+    "text": "{T}, Sacrifice ten nonland permanents: Each opponent loses 10 life."
+   }
+  ],
+  "name": "Bolas's Citadel",
+  "source": "You may look at the top card of your library any time.\nYou may play lands and cast spells from the top of your library. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.\n{T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.",
+  "statics": [
+   {
+    "prompt": "You may look at the top card of your library any time."
+   },
+   {
+    "prompt": "You may play lands and cast spells from the top of your library."
+   },
+   {
+    "prompt": "If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost."
+   }
+  ],
+  "status": "auto"
+ },
+ "Boros Charm": {
+  "name": "Boros Charm",
+  "source": "Choose one —\n• Boros Charm deals 4 damage to target player or planeswalker.\n• Permanents you control gain indestructible until end of turn.\n• Target creature gains double strike until end of turn.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "damage": {
+          "n": 4,
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "4 damage to target player"
+      },
+      {
+       "do": [
+        {
+         "grant": {
+          "kw": [
+           "Indestructible"
+          ],
+          "target": {
+           "each": {}
+          }
+         }
+        }
+       ],
+       "label": "Permanents you control gain indestructible"
+      },
+      {
+       "do": [
+        {
+         "grant": {
+          "kw": [
+           "Double strike"
+          ],
+          "target": {
+           "pick": {
+            "creature": true
+           }
+          }
+         }
+        }
+       ],
+       "label": "Target creature gains double strike"
+      }
+     ],
+     "text": "Choose one —"
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Captivating Vampire": {
+  "activated": [
+   {
+    "cost": {
+     "tapUntapped": {
+      "filter": {
+       "subtype": "Vampire"
+      },
+      "n": 5
+     }
+    },
+    "do": [
+     {
+      "prompt": "Gain control of target creature."
+     },
+     {
+      "prompt": "It becomes a Vampire in addition to its other types."
+     }
+    ],
+    "text": "Tap five untapped Vampires you control: Gain control of target creature. It becomes a Vampire in addition to its other types."
+   }
+  ],
+  "name": "Captivating Vampire",
+  "source": "Other Vampire creatures you control get +1/+1.\nTap five untapped Vampires you control: Gain control of target creature. It becomes a Vampire in addition to its other types.",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Vampire creatures you control get +1/+1."
+   }
+  ],
+  "status": "auto"
+ },
+ "Cavern of Souls": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Cavern of Souls",
+  "source": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type, and that spell can't be countered.",
+  "status": "auto"
+ },
+ "Caves of Koilos": {
+  "name": "Caves of Koilos",
+  "source": "{T}: Add {C}.\n{T}: Add {W} or {B}. This land deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Champion of Dusk": {
+  "name": "Champion of Dusk",
+  "source": "When this creature enters, you draw X cards and you lose X life, where X is the number of Vampires you control.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": {
+       "count": {
+        "subtype": "Vampire"
+       }
+      }
+     },
+     {
+      "loseLife": {
+       "count": {
+        "subtype": "Vampire"
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, you draw X cards and you lose X life, where X is the number of Vampires you control."
+   }
+  ]
+ },
+ "Charismatic Conqueror": {
+  "name": "Charismatic Conqueror",
+  "source": "Vigilance\nWhenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a 1/1 white Vampire creature token with lifelink.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a 1/1 white Vampire creature token with lifelink."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "enters",
+    "text": "Whenever an artifact or creature an opponent controls enters untapped, they may tap that permanent. If they don't, you create a 1/1 white Vampire creature token with lifelink."
+   }
+  ]
+ },
+ "Clavileño, First of the Blessed": {
+  "name": "Clavileño, First of the Blessed",
+  "source": "Whenever you attack, target attacking Vampire that isn't a Demon becomes a Demon in addition to its other types. It gains \"When this creature dies, draw a card and create a tapped 4/3 white and black Vampire Demon creature token with flying.\"",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Target attacking Vampire that isn't a Demon becomes a Demon in addition to its other types."
+     },
+     {
+      "prompt": "It gains \"When this creature dies, draw a card and create a tapped 4/3 white and black Vampire Demon creature token with flying.\""
+     }
+    ],
+    "on": "attacks",
+    "text": "Whenever you attack, target attacking Vampire that isn't a Demon becomes a Demon in addition to its other types. It gains \"When this creature dies, draw a card and create a tapped 4/3 white and black Vampire Demon creature token with flying.\""
+   }
+  ]
+ },
+ "Command Tower": {
+  "name": "Command Tower",
+  "source": "{T}: Add one mana of any color in your commander's color identity.",
+  "status": "auto"
+ },
+ "Cordial Vampire": {
+  "name": "Cordial Vampire",
+  "source": "Whenever this creature or another creature dies, put a +1/+1 counter on each Vampire you control.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever this creature or another creature dies, put a +1/+1 counter on each Vampire you control."
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "other": true
+    },
+    "on": "dies",
+    "text": "Whenever this creature or another creature dies, put a +1/+1 counter on each Vampire you control."
+   }
+  ]
+ },
+ "Cruel Celebrant": {
+  "name": "Cruel Celebrant",
+  "source": "Whenever this creature or another creature or planeswalker you control dies, each opponent loses 1 life and you gain 1 life.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever this creature or another creature or planeswalker you control dies, each opponent loses 1 life and you gain 1 life."
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "other": true
+    },
+    "on": "dies",
+    "text": "Whenever this creature or another creature or planeswalker you control dies, each opponent loses 1 life and you gain 1 life."
+   }
+  ]
+ },
+ "Damn": {
+  "name": "Damn",
+  "source": "Destroy target creature. A creature destroyed this way can't be regenerated.\nOverload {2}{W}{W} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+  "spell": [
+   {
+    "prompt": "Destroy target creature."
+   },
+   {
+    "prompt": "A creature destroyed this way can't be regenerated."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Dark Ritual": {
+  "name": "Dark Ritual",
+  "source": "Add {B}{B}{B}.",
+  "spell": [
+   {
+    "addMana": "{B}{B}{B}"
+   }
+  ],
+  "status": "auto"
+ },
+ "Demonic Tutor": {
+  "name": "Demonic Tutor",
+  "source": "Search your library for a card, put that card into your hand, then shuffle.",
+  "spell": [
+   {
+    "prompt": "Search your library for a card, put that card into your hand, then shuffle."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Diabolic Intent": {
+  "name": "Diabolic Intent",
+  "source": "As an additional cost to cast this spell, sacrifice a creature.\nSearch your library for a card, put that card into your hand, then shuffle.",
+  "spell": [
+   {
+    "prompt": "As an additional cost to cast this spell, sacrifice a creature."
+   },
+   {
+    "prompt": "Search your library for a card, put that card into your hand, then shuffle."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Dragonskull Summit": {
+  "name": "Dragonskull Summit",
+  "source": "This land enters tapped unless you control a Swamp or a Mountain.\n{T}: Add {B} or {R}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "youControl": {
+          "subtype": [
+           "Swamp",
+           "Mountain"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control a Swamp or a Mountain."
+   }
+  ]
+ },
+ "Drana, Liberator of Malakir": {
+  "name": "Drana, Liberator of Malakir",
+  "source": "Flying, first strike\nWhenever Drana deals combat damage to a player, put a +1/+1 counter on each attacking creature you control.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Put a +1/+1 counter on each attacking creature you control."
+     }
+    ],
+    "on": "combatDamage",
+    "self": true,
+    "text": "Whenever Drana deals combat damage to a player, put a +1/+1 counter on each attacking creature you control."
+   }
+  ]
+ },
+ "Edgar Markov": {
+  "name": "Edgar Markov",
+  "source": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token.\nFirst strike, haste\nWhenever Edgar attacks, put a +1/+1 counter on each Vampire you control.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token."
+     }
+    ],
+    "filter": {
+     "subtype": "Vampire"
+    },
+    "on": "cast",
+    "text": "Eminence — Whenever you cast another Vampire spell, if Edgar is in the command zone or on the battlefield, create a 1/1 black Vampire creature token."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Whenever Edgar attacks, put a +1/+1 counter on each Vampire you control."
+     }
+    ],
+    "on": "attacks",
+    "text": "Whenever Edgar attacks, put a +1/+1 counter on each Vampire you control."
+   }
+  ]
+ },
+ "Edgar Markov's Coffin": {
+  "name": "Edgar Markov's Coffin",
+  "source": "At the beginning of your upkeep, create a 1/1 white and black Vampire creature token with lifelink and put a bloodline counter on Edgar Markov's Coffin. Then if there are three or more bloodline counters on it, remove those counters and transform it.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Create a 1/1 white and black Vampire creature token with lifelink and put a bloodline counter on Edgar Markov's Coffin."
+     },
+     {
+      "prompt": "Then if there are three or more bloodline counters on it, remove those counters and transform it."
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, create a 1/1 white and black Vampire creature token with lifelink and put a bloodline counter on Edgar Markov's Coffin. Then if there are three or more bloodline counters on it, remove those counters and transform it."
+   }
+  ]
+ },
+ "Edgar, Charmed Groom // Edgar Markov's Coffin": {
+  "name": "Edgar, Charmed Groom // Edgar Markov's Coffin",
+  "source": "Other Vampires you control get +1/+1.\nWhen Edgar dies, return it to the battlefield transformed under its owner's control.",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Vampires you control get +1/+1."
+   }
+  ],
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Return it to the battlefield transformed under its owner's control."
+     }
+    ],
+    "on": "dies",
+    "self": true,
+    "text": "When Edgar dies, return it to the battlefield transformed under its owner's control."
+   }
+  ]
+ },
+ "Elenda, the Dusk Rose": {
+  "name": "Elenda, the Dusk Rose",
+  "source": "Lifelink\nWhenever another creature dies, put a +1/+1 counter on Elenda.\nWhen Elenda dies, create X 1/1 white Vampire creature tokens with lifelink, where X is Elenda's power.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever another creature dies, put a +1/+1 counter on Elenda."
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "other": true
+    },
+    "on": "dies",
+    "text": "Whenever another creature dies, put a +1/+1 counter on Elenda."
+   },
+   {
+    "do": [
+     {
+      "token": {
+       "kw": [
+        "Lifelink"
+       ],
+       "n": "count:power-of-self",
+       "name": "Vampire",
+       "power": 1,
+       "toughness": 1,
+       "types": [
+        "Creature",
+        "Vampire"
+       ]
+      }
+     }
+    ],
+    "on": "dies",
+    "self": true,
+    "text": "When Elenda dies, create X 1/1 white Vampire creature tokens with lifelink, where X is Elenda's power."
+   }
+  ]
+ },
+ "Emeritus of Woe // Demonic Tutor": {
+  "name": "Emeritus of Woe // Demonic Tutor",
+  "source": "This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)\nAt the beginning of your end step, if two or more creatures died this turn, this creature becomes prepared.",
+  "statics": [
+   {
+    "prompt": "Emeritus of Woe enters prepared."
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "At the beginning of your end step, if two or more creatures died this turn, this creature becomes prepared."
+     }
+    ],
+    "on": "endStep",
+    "text": "At the beginning of your end step, if two or more creatures died this turn, this creature becomes prepared."
+   }
+  ]
+ },
+ "Exquisite Blood": {
+  "name": "Exquisite Blood",
+  "source": "Whenever an opponent loses life, you gain that much life.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent loses life, you gain that much life."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent loses life, you gain that much life."
+   }
+  ]
+ },
+ "Forerunner of the Legion": {
+  "name": "Forerunner of the Legion",
+  "source": "When this creature enters, you may search your library for a Vampire card, reveal it, then shuffle and put that card on top.\nWhenever another Vampire you control enters, target creature gets +1/+1 until end of turn.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "You may search your library for a Vampire card, reveal it, then shuffle and put that card on top."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, you may search your library for a Vampire card, reveal it, then shuffle and put that card on top."
+   },
+   {
+    "do": [
+     {
+      "pump": {
+       "p": 1,
+       "t": 1,
+       "target": {
+        "n": 1,
+        "pick": {
+         "creature": true
+        }
+       }
+      }
+     }
+    ],
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "on": "enters",
+    "text": "Whenever another Vampire you control enters, target creature gets +1/+1 until end of turn."
+   }
+  ]
+ },
+ "Godless Shrine": {
+  "name": "Godless Shrine",
+  "source": "({T}: Add {W} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "As Godless Shrine enters, you may pay 2 life. If you don't, it enters tapped."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+   }
+  ]
+ },
+ "Herald's Horn": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Herald's Horn",
+  "source": "As this artifact enters, choose a creature type.\nCreature spells you cast of the chosen type cost {1} less to cast.\nAt the beginning of your upkeep, look at the top card of your library. If it's a creature card of the chosen type, you may reveal it and put it into your hand.",
+  "statics": [
+   {
+    "costLess": 1,
+    "filter": {
+     "creature": true,
+     "subtype": "$chosen"
+    },
+    "scope": "spells-you-cast",
+    "text": "Creature spells you cast of the chosen type cost {1} less to cast."
+   }
+  ],
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "lookTop": {
+       "n": 1,
+       "pick": {
+        "filter": {
+         "creature": true,
+         "subtype": "$chosen"
+        },
+        "n": 1,
+        "to": "hand"
+       },
+       "rest": "top"
+      }
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, look at the top card of your library. If it's a creature card of the chosen type, you may reveal it and put it into your hand."
+   }
+  ]
+ },
+ "Indulgent Aristocrat": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}",
+     "sac": {
+      "filter": {
+       "creature": true
+      }
+     }
+    },
+    "do": [
+     {
+      "prompt": "Put a +1/+1 counter on each Vampire you control."
+     }
+    ],
+    "text": "{2}, Sacrifice a creature: Put a +1/+1 counter on each Vampire you control."
+   }
+  ],
+  "name": "Indulgent Aristocrat",
+  "source": "Lifelink\n{2}, Sacrifice a creature: Put a +1/+1 counter on each Vampire you control.",
+  "status": "prompt"
+ },
+ "Isolated Chapel": {
+  "name": "Isolated Chapel",
+  "source": "This land enters tapped unless you control a Plains or a Swamp.\n{T}: Add {W} or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "tap": {
+          "target": "self"
+         }
+        }
+       ],
+       "if": {
+        "not": {
+         "youControl": {
+          "subtype": [
+           "Plains",
+           "Swamp"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you control a Plains or a Swamp."
+   }
+  ]
+ },
+ "Knight of the Ebon Legion": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}{B}"
+    },
+    "do": [
+     {
+      "pump": {
+       "kw": [
+        "Deathtouch"
+       ],
+       "p": 3,
+       "t": 3,
+       "target": "self"
+      }
+     }
+    ],
+    "text": "{2}{B}: This creature gets +3/+3 and gains deathtouch until end of turn."
+   }
+  ],
+  "name": "Knight of the Ebon Legion",
+  "source": "{2}{B}: This creature gets +3/+3 and gains deathtouch until end of turn.\nAt the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on this creature. (Damage causes loss of life.)",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "At the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on this creature."
+     }
+    ],
+    "on": "endStep",
+    "text": "At the beginning of your end step, if a player lost 4 or more life this turn, put a +1/+1 counter on this creature."
+   }
+  ]
+ },
+ "Legion Lieutenant": {
+  "name": "Legion Lieutenant",
+  "source": "Other Vampires you control get +1/+1.",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Vampires you control get +1/+1."
+   }
+  ],
+  "status": "auto"
+ },
+ "Lord of Lineage": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "token": {
+       "kw": [
+        "Flying"
+       ],
+       "n": 1,
+       "name": "Vampire",
+       "power": 2,
+       "toughness": 2,
+       "types": [
+        "Creature",
+        "Vampire"
+       ]
+      }
+     }
+    ],
+    "text": "{T}: Create a 2/2 black Vampire creature token with flying."
+   }
+  ],
+  "name": "Lord of Lineage",
+  "source": "Flying\nOther Vampire creatures you control get +2/+2.\n{T}: Create a 2/2 black Vampire creature token with flying.",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "p": 2,
+    "scope": "creatures-you-control",
+    "t": 2,
+    "text": "Other Vampire creatures you control get +2/+2."
+   }
+  ],
+  "status": "auto"
+ },
+ "Luxury Suite": {
+  "name": "Luxury Suite",
+  "source": "This land enters tapped unless you have two or more opponents.\n{T}: Add {B} or {R}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you have two or more opponents."
+   }
+  ]
+ },
+ "Malakir Bloodwitch": {
+  "name": "Malakir Bloodwitch",
+  "source": "Flying, protection from white\nWhen this creature enters, each opponent loses life equal to the number of Vampires you control. You gain life equal to the life lost this way.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Each opponent loses life equal to the number of Vampires you control."
+     },
+     {
+      "prompt": "You gain life equal to the life lost this way."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, each opponent loses life equal to the number of Vampires you control. You gain life equal to the life lost this way."
+   }
+  ]
+ },
+ "Marauding Blight-Priest": {
+  "name": "Marauding Blight-Priest",
+  "source": "Whenever you gain life, each opponent loses 1 life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "oppLoseLife": 1
+     }
+    ],
+    "filter": {
+     "gain": true,
+     "who": "you"
+    },
+    "on": "life",
+    "text": "Whenever you gain life, each opponent loses 1 life."
+   }
+  ]
+ },
+ "Markov Baron": {
+  "name": "Markov Baron",
+  "source": "Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)\nLifelink\nOther Vampires you control get +1/+1.\nMadness {2}{B} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Vampires you control get +1/+1."
+   },
+   {
+    "prompt": "Madness {2}{B}"
+   }
+  ],
+  "status": "auto"
+ },
+ "Marsh Flats": {
+  "activated": [
+   {
+    "cost": {
+     "life": 1,
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+     }
+    ],
+    "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+   }
+  ],
+  "name": "Marsh Flats",
+  "source": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle.",
+  "status": "auto"
+ },
+ "Master of Dark Rites": {
+  "name": "Master of Dark Rites",
+  "source": "{T}, Sacrifice another creature: Add {B}{B}{B}. Spend this mana only to cast Vampire, Cleric, and/or Demon spells.",
+  "status": "auto"
+ },
+ "Mavren Fein, Dusk Apostle": {
+  "name": "Mavren Fein, Dusk Apostle",
+  "source": "Whenever one or more nontoken Vampires you control attack, create a 1/1 white Vampire creature token with lifelink.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever one or more nontoken Vampires you control attack, create a 1/1 white Vampire creature token with lifelink."
+     }
+    ],
+    "filter": {
+     "nontoken": true,
+     "subtype": "Vampire"
+    },
+    "on": "attacks",
+    "text": "Whenever one or more nontoken Vampires you control attack, create a 1/1 white Vampire creature token with lifelink."
+   }
+  ]
+ },
+ "Mountain": {
+  "name": "Mountain",
+  "source": "({T}: Add {R}.)",
+  "status": "auto"
+ },
+ "New Blood": {
+  "name": "New Blood",
+  "source": "As an additional cost to cast this spell, tap an untapped Vampire you control.\nGain control of target creature. Change the text of that creature by replacing all instances of one creature type with Vampire.",
+  "spell": [
+   {
+    "prompt": "As an additional cost to cast this spell, tap an untapped Vampire you control."
+   },
+   {
+    "prompt": "Gain control of target creature."
+   },
+   {
+    "prompt": "Change the text of that creature by replacing all instances of one creature type with Vampire."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Olivia's Wrath": {
+  "name": "Olivia's Wrath",
+  "source": "Each non-Vampire creature gets -X/-X until end of turn, where X is the number of Vampires you control.",
+  "spell": [
+   {
+    "prompt": "Each non-Vampire creature gets -X/-X until end of turn, where X is the number of Vampires you control."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Path of Ancestry": {
+  "name": "Path of Ancestry",
+  "source": "This land enters tapped.\n{T}: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped."
+   }
+  ]
+ },
+ "Path to Exile": {
+  "name": "Path to Exile",
+  "notes": "Goldfish: the dummy has no creatures; the useful mode is your own creature for a land. The search may find nothing.",
+  "source": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "creature-you-control"
+         }
+        },
+        {
+         "ramp": {
+          "filter": "basic",
+          "n": 1,
+          "tapped": true
+         }
+        }
+       ],
+       "label": "One of my creatures (I may search for a basic land)"
+      },
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's creature (the dummy has none)"
+      }
+     ],
+     "text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle."
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Phyrexian Altar": {
+  "activated": [
+   {
+    "cost": {
+     "sac": {
+      "filter": {
+       "creature": true
+      }
+     }
+    },
+    "do": [
+     {
+      "addMana": "{any}"
+     }
+    ],
+    "text": "Sacrifice a creature: Add one mana of any color."
+   }
+  ],
+  "name": "Phyrexian Altar",
+  "source": "Sacrifice a creature: Add one mana of any color.",
+  "status": "auto"
+ },
+ "Phyrexian Arena": {
+  "name": "Phyrexian Arena",
+  "source": "At the beginning of your upkeep, you draw a card and lose 1 life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     },
+     {
+      "loseLife": 1
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, you draw a card and lose 1 life."
+   }
+  ]
+ },
+ "Phyrexian Tower": {
+  "name": "Phyrexian Tower",
+  "source": "{T}: Add {C}.\n{T}, Sacrifice a creature: Add {B}{B}.",
+  "status": "auto"
+ },
+ "Plains": {
+  "name": "Plains",
+  "source": "({T}: Add {W}.)",
+  "status": "auto"
+ },
+ "Ruinous Ultimatum": {
+  "name": "Ruinous Ultimatum",
+  "source": "Destroy all nonland permanents your opponents control.",
+  "spell": [
+   {
+    "prompt": "Destroy all nonland permanents your opponents control."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Sacred Foundry": {
+  "name": "Sacred Foundry",
+  "source": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "As this land enters, you may pay 2 life. If you don't, it enters tapped."
+   }
+  ]
+ },
+ "Sanctum Seeker": {
+  "name": "Sanctum Seeker",
+  "source": "Whenever a Vampire you control attacks, each opponent loses 1 life and you gain 1 life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "oppLoseLife": 1
+     },
+     {
+      "gainLife": 1
+     }
+    ],
+    "filter": {
+     "subtype": "Vampire"
+    },
+    "on": "attacks",
+    "text": "Whenever a Vampire you control attacks, each opponent loses 1 life and you gain 1 life."
+   }
+  ]
+ },
+ "Sanguine Bond": {
+  "name": "Sanguine Bond",
+  "source": "Whenever you gain life, target opponent loses that much life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "oppLoseLife": "count:event-amount"
+     }
+    ],
+    "filter": {
+     "gain": true,
+     "who": "you"
+    },
+    "on": "life",
+    "text": "Whenever you gain life, target opponent loses that much life."
+   }
+  ]
+ },
+ "Savai Triome": {
+  "name": "Savai Triome",
+  "source": "({T}: Add {R}, {W}, or {B}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped."
+   }
+  ]
+ },
+ "Secluded Courtyard": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Secluded Courtyard",
+  "source": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type or activate an ability of a creature source of the chosen type.",
+  "status": "auto"
+ },
+ "Shared Animosity": {
+  "name": "Shared Animosity",
+  "notes": "Modelled as a live bonus on each attacking creature (+1/+0 per other attacking creature sharing a type); it ends when combat ends instead of at end of turn.",
+  "source": "Whenever a creature you control attacks, it gets +1/+0 until end of turn for each other attacking creature that shares a creature type with it.",
+  "statics": [
+   {
+    "anthemPer": {
+     "filter": {
+      "attacking": true
+     },
+     "p": {
+      "count": {
+       "attacking": true,
+       "creature": true,
+       "sharesTypeWithThis": true
+      }
+     },
+     "scope": "creatures-you-control"
+    },
+    "text": "Whenever a creature you control attacks, it gets +1/+0 until end of turn for each other attacking creature that shares a creature type with it."
+   }
+  ],
+  "status": "hand"
+ },
+ "Skullclamp": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}"
+    },
+    "do": [
+     {
+      "attach": {}
+     }
+    ],
+    "label": "Equip",
+    "limit": "sorcery-speed",
+    "text": "Equip {1}"
+   }
+  ],
+  "name": "Skullclamp",
+  "source": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+  "statics": [
+   {
+    "p": 1,
+    "scope": "attached",
+    "t": -1,
+    "text": "Equipped creature gets +1/-1."
+   },
+   {
+    "p": {
+     "of": "this",
+     "stat": "counters.hone"
+    },
+    "scope": "attached",
+    "text": "Each hone counter on an Equipment grants +1/+0 to equipped creature."
+   }
+  ],
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 2
+     }
+    ],
+    "filter": {
+     "attachedToThis": true
+    },
+    "on": "dies",
+    "text": "Whenever equipped creature dies, draw two cards."
+   }
+  ]
+ },
+ "Smothering Tithe": {
+  "name": "Smothering Tithe",
+  "notes": "Triggers only when an opponent draws (the dummy never does): silent on purpose.",
+  "source": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "status": "hand"
+ },
+ "Sol Ring": {
+  "name": "Sol Ring",
+  "source": "{T}: Add {C}{C}.",
+  "status": "auto"
+ },
+ "Sorin, Imperious Bloodlord": {
+  "activated": [
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "+1: Target creature you control gains deathtouch and lifelink until end of turn. If it's a Vampire, put a +1/+1 counter on it."
+     }
+    ],
+    "text": "+1: Target creature you control gains deathtouch and lifelink until end of turn. If it's a Vampire, put a +1/+1 counter on it."
+   },
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "+1: You may sacrifice a Vampire. When you do, Sorin deals 3 damage to any target and you gain 3 life."
+     }
+    ],
+    "text": "+1: You may sacrifice a Vampire. When you do, Sorin deals 3 damage to any target and you gain 3 life."
+   },
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "−3: You may put a Vampire creature card from your hand onto the battlefield."
+     }
+    ],
+    "text": "−3: You may put a Vampire creature card from your hand onto the battlefield."
+   }
+  ],
+  "name": "Sorin, Imperious Bloodlord",
+  "source": "+1: Target creature you control gains deathtouch and lifelink until end of turn. If it's a Vampire, put a +1/+1 counter on it.\n+1: You may sacrifice a Vampire. When you do, Sorin deals 3 damage to any target and you gain 3 life.\n−3: You may put a Vampire creature card from your hand onto the battlefield.",
+  "status": "prompt"
+ },
+ "Stromkirk Captain": {
+  "name": "Stromkirk Captain",
+  "source": "First strike\nOther Vampire creatures you control get +1/+1 and have first strike.",
+  "statics": [
+   {
+    "filter": {
+     "other": true,
+     "subtype": "Vampire"
+    },
+    "kw": [
+     "First strike"
+    ],
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Other Vampire creatures you control get +1/+1 and have first strike."
+   }
+  ],
+  "status": "auto"
+ },
+ "Swamp": {
+  "name": "Swamp",
+  "source": "({T}: Add {B}.)",
+  "status": "auto"
+ },
+ "Swords to Plowshares": {
+  "name": "Swords to Plowshares",
+  "source": "Exile target creature. Its controller gains life equal to its power.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's creature (the dummy has none)"
+      },
+      {
+       "do": [
+        {
+         "exile": {
+          "target": "creature-you-control"
+         }
+        },
+        {
+         "gainLife": {
+          "of": "target",
+          "stat": "power"
+         }
+        }
+       ],
+       "label": "One of my creatures"
+      }
+     ],
+     "text": "Exile target creature. Its controller gains life equal to its power."
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Talisman of Hierarchy": {
+  "name": "Talisman of Hierarchy",
+  "source": "{T}: Add {C}.\n{T}: Add {W} or {B}. This artifact deals 1 damage to you.",
+  "status": "auto"
+ },
+ "Teferi's Protection": {
+  "name": "Teferi's Protection",
+  "notes": "Silent apart from exiling itself: life lock, protection and phasing only matter against an opponent.",
+  "source": "Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)\nExile Teferi's Protection.",
+  "spell": [
+   {
+    "exileFromGy": {
+     "filter": {
+      "name": "Teferi's Protection"
+     },
+     "n": 1
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Three Tree City": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Choose a color."
+     },
+     {
+      "prompt": "Add an amount of mana of that color equal to the number of creatures you control of the chosen type."
+     }
+    ],
+    "text": "{2}, {T}: Choose a color. Add an amount of mana of that color equal to the number of creatures you control of the chosen type."
+   }
+  ],
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Three Tree City",
+  "source": "As Three Tree City enters, choose a creature type.\n{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to the number of creatures you control of the chosen type.",
+  "status": "auto"
+ },
+ "Twilight Prophet": {
+  "name": "Twilight Prophet",
+  "source": "Flying\nAscend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)\nAt the beginning of your upkeep, if you have the city's blessing, reveal the top card of your library and put it into your hand. Each opponent loses X life and you gain X life, where X is that card's mana value.",
+  "statics": [
+   {
+    "prompt": "Ascend"
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "At the beginning of your upkeep, if you have the city's blessing, reveal the top card of your library and put it into your hand. Each opponent loses X life and you gain X life, where X is that card's mana value."
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, if you have the city's blessing, reveal the top card of your library and put it into your hand. Each opponent loses X life and you gain X life, where X is that card's mana value."
+   }
+  ]
+ },
+ "Unclaimed Territory": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Unclaimed Territory",
+  "source": "As this land enters, choose a creature type.\n{T}: Add {C}.\n{T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type.",
+  "status": "auto"
+ },
+ "Urborg, Tomb of Yawgmoth": {
+  "name": "Urborg, Tomb of Yawgmoth",
+  "notes": "Lands also tap for {B}; they do not get the Swamp subtype for filters.",
+  "source": "Each land is a Swamp in addition to its other land types.",
+  "statics": [
+   {
+    "landsAreSwamps": true,
+    "text": "Each land is a Swamp in addition to its other land types."
+   }
+  ],
+  "status": "hand"
+ },
+ "Vampire Socialite": {
+  "name": "Vampire Socialite",
+  "source": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen this creature enters, if an opponent lost life this turn, put a +1/+1 counter on each other Vampire you control.\nAs long as an opponent lost life this turn, each other Vampire you control enters with an additional +1/+1 counter on it.",
+  "statics": [
+   {
+    "prompt": "As long as an opponent lost life this turn, each other Vampire you control enters with an additional +1/+1 counter on it."
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "When this creature enters, if an opponent lost life this turn, put a +1/+1 counter on each other Vampire you control."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, if an opponent lost life this turn, put a +1/+1 counter on each other Vampire you control."
+   }
+  ]
+ },
+ "Vampire of the Dire Moon": {
+  "name": "Vampire of the Dire Moon",
+  "source": "Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)\nLifelink (Damage dealt by this creature also causes you to gain that much life.)",
+  "status": "auto"
+ },
+ "Vampiric Tutor": {
+  "name": "Vampiric Tutor",
+  "source": "Search your library for a card, then shuffle and put that card on top. You lose 2 life.",
+  "spell": [
+   {
+    "tutor": {
+     "to": "top"
+    }
+   },
+   {
+    "loseLife": 2
+   }
+  ],
+  "status": "hand"
+ },
+ "Vanquisher's Banner": {
+  "chooseOn": {
+   "enters": {
+    "kind": "creatureType"
+   }
+  },
+  "name": "Vanquisher's Banner",
+  "source": "As this artifact enters, choose a creature type.\nCreatures you control of the chosen type get +1/+1.\nWhenever you cast a creature spell of the chosen type, draw a card.",
+  "statics": [
+   {
+    "filter": {
+     "subtype": "$chosen"
+    },
+    "p": 1,
+    "scope": "creatures-you-control",
+    "t": 1,
+    "text": "Creatures you control of the chosen type get +1/+1."
+   }
+  ],
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "subtype": "$chosen"
+    },
+    "on": "cast",
+    "text": "Whenever you cast a creature spell of the chosen type, draw a card."
+   }
+  ]
+ },
+ "Vault of Champions": {
+  "name": "Vault of Champions",
+  "source": "This land enters tapped unless you have two or more opponents.\n{T}: Add {W} or {B}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped unless you have two or more opponents."
+   }
+  ]
+ },
+ "Vengeful Bloodwitch": {
+  "name": "Vengeful Bloodwitch",
+  "source": "Whenever this creature or another creature you control dies, target opponent loses 1 life and you gain 1 life.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "oppLoseLife": 1
+     },
+     {
+      "gainLife": 1
+     }
+    ],
+    "on": "dies",
+    "selfOr": {
+     "creature": true,
+     "other": true
+    },
+    "text": "Whenever this creature or another creature you control dies, target opponent loses 1 life and you gain 1 life."
+   }
+  ]
+ },
+ "Village Rites": {
+  "name": "Village Rites",
+  "source": "As an additional cost to cast this spell, sacrifice a creature.\nDraw two cards.",
+  "spell": [
+   {
+    "prompt": "As an additional cost to cast this spell, sacrifice a creature."
+   },
+   {
+    "draw": 2
+   }
+  ],
+  "status": "auto"
+ },
+ "Viscera Seer": {
+  "activated": [
+   {
+    "cost": {
+     "sac": {
+      "filter": {
+       "creature": true
+      }
+     }
+    },
+    "do": [
+     {
+      "scry": 1
+     }
+    ],
+    "text": "Sacrifice a creature: Scry 1."
+   }
+  ],
+  "name": "Viscera Seer",
+  "source": "Sacrifice a creature: Scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "status": "auto"
+ },
+ "Vito, Thorn of the Dusk Rose": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{3}{B}{B}"
+    },
+    "do": [
+     {
+      "grant": {
+       "kw": [
+        "Lifelink"
+       ],
+       "target": "each-creature-you-control"
+      }
+     }
+    ],
+    "text": "{3}{B}{B}: Creatures you control gain lifelink until end of turn."
+   }
+  ],
+  "name": "Vito, Thorn of the Dusk Rose",
+  "source": "Whenever you gain life, target opponent loses that much life.\n{3}{B}{B}: Creatures you control gain lifelink until end of turn.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "oppLoseLife": "count:event-amount"
+     }
+    ],
+    "filter": {
+     "gain": true,
+     "who": "you"
+    },
+    "on": "life",
+    "text": "Whenever you gain life, target opponent loses that much life."
+   }
+  ]
+ },
+ "Voldaren Estate": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{5}",
+     "tap": true
+    },
+    "do": [
+     {
+      "token": {
+       "n": 1,
+       "name": "Blood",
+       "types": [
+        "Artifact",
+        "Blood"
+       ]
+      }
+     },
+     {
+      "prompt": "This ability costs {1} less to activate for each Vampire you control."
+     }
+    ],
+    "text": "{5}, {T}: Create a Blood token. This ability costs {1} less to activate for each Vampire you control."
+   }
+  ],
+  "name": "Voldaren Estate",
+  "source": "{T}: Add {C}.\n{T}, Pay 1 life: Add one mana of any color. Spend this mana only to cast a Vampire spell.\n{5}, {T}: Create a Blood token. This ability costs {1} less to activate for each Vampire you control. (It's an artifact with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")",
+  "status": "auto"
+ },
+ "Welcoming Vampire": {
+  "name": "Welcoming Vampire",
+  "source": "Flying\nWhenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "filter": {
+     "creature": true,
+     "other": true,
+     "powerLe": 2
+    },
+    "limit": "once-per-turn",
+    "on": "enters",
+    "text": "Whenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn."
+   }
+  ]
+ },
+ "Yahenni, Undying Partisan": {
+  "activated": [
+   {
+    "cost": {
+     "sac": {
+      "filter": {
+       "creature": true,
+       "other": true
+      }
+     }
+    },
+    "do": [
+     {
+      "grant": {
+       "kw": [
+        "Indestructible"
+       ],
+       "target": "self"
+      }
+     }
+    ],
+    "text": "Sacrifice another creature: Yahenni gains indestructible until end of turn."
+   }
+  ],
+  "name": "Yahenni, Undying Partisan",
+  "source": "Haste\nWhenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni.\nSacrifice another creature: Yahenni gains indestructible until end of turn.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni."
+   }
+  ]
+ }
+}

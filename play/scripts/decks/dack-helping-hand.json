@@ -1,0 +1,1688 @@
+{
+ "Akroma, Angel of Wrath": {
+  "name": "Akroma, Angel of Wrath",
+  "source": "Flying, first strike, vigilance, trample, haste, protection from black and from red",
+  "status": "auto"
+ },
+ "Ancient Tomb": {
+  "name": "Ancient Tomb",
+  "source": "{T}: Add {C}{C}. This land deals 2 damage to you.",
+  "status": "auto"
+ },
+ "Angel of Serenity": {
+  "name": "Angel of Serenity",
+  "source": "Flying\nWhen this creature enters, you may exile up to three other target creatures from the battlefield and/or creature cards from graveyards.\nWhen this creature leaves the battlefield, return the exiled cards to their owners' hands.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "You may exile up to three other target creatures from the battlefield and/or creature cards from graveyards."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, you may exile up to three other target creatures from the battlefield and/or creature cards from graveyards."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Return the exiled cards to their owners' hands."
+     }
+    ],
+    "on": "leaves",
+    "self": true,
+    "text": "When this creature leaves the battlefield, return the exiled cards to their owners' hands."
+   }
+  ]
+ },
+ "Angel of the Ruins": {
+  "name": "Angel of the Ruins",
+  "notes": "The dummy controls no artifacts or enchantments: the pick offers your own (pick none to skip).",
+  "source": "Flying\nWhen this creature enters, exile up to two target artifacts and/or enchantments.\nPlainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "exile": {
+       "target": {
+        "n": 2,
+        "optional": true,
+        "pick": {
+         "type": [
+          "Artifact",
+          "Enchantment"
+         ]
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, exile up to two target artifacts and/or enchantments."
+   }
+  ],
+  "typecycling": {
+   "cost": "{2}",
+   "filter": {
+    "subtype": "Plains"
+   }
+  }
+ },
+ "Archaeomancer's Map": {
+  "name": "Archaeomancer's Map",
+  "source": "When this artifact enters, search your library for up to two basic Plains cards, reveal them, put them into your hand, then shuffle.\nWhenever a land an opponent controls enters, if that player controls more lands than you, you may put a land card from your hand onto the battlefield.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Search your library for up to two basic Plains cards, reveal them, put them into your hand, then shuffle."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this artifact enters, search your library for up to two basic Plains cards, reveal them, put them into your hand, then shuffle."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Whenever a land an opponent controls enters, if that player controls more lands than you, you may put a land card from your hand onto the battlefield."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "enters",
+    "optional": true,
+    "text": "Whenever a land an opponent controls enters, if that player controls more lands than you, you may put a land card from your hand onto the battlefield."
+   }
+  ]
+ },
+ "Authority of the Consuls": {
+  "name": "Authority of the Consuls",
+  "source": "Creatures your opponents control enter tapped.\nWhenever a creature an opponent controls enters, you gain 1 life.",
+  "statics": [
+   {
+    "prompt": "Creatures your opponents control enter tapped."
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever a creature an opponent controls enters, you gain 1 life."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "enters",
+    "text": "Whenever a creature an opponent controls enters, you gain 1 life."
+   }
+  ]
+ },
+ "Beza, the Bounding Spring": {
+  "name": "Beza, the Bounding Spring",
+  "source": "When Beza enters, create a Treasure token if an opponent controls more lands than you. You gain 4 life if an opponent has more life than you. Create two 1/1 blue Fish creature tokens if an opponent controls more creatures than you. Draw a card if an opponent has more cards in hand than you.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Create a Treasure token if an opponent controls more lands than you."
+     },
+     {
+      "prompt": "You gain 4 life if an opponent has more life than you."
+     },
+     {
+      "prompt": "Create two 1/1 blue Fish creature tokens if an opponent controls more creatures than you."
+     },
+     {
+      "prompt": "Draw a card if an opponent has more cards in hand than you."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When Beza enters, create a Treasure token if an opponent controls more lands than you. You gain 4 life if an opponent has more life than you. Create two 1/1 blue Fish creature tokens if an opponent controls more creatures than you. Draw a card if an opponent has more cards in hand than you."
+   }
+  ]
+ },
+ "Blightsteel Colossus": {
+  "name": "Blightsteel Colossus",
+  "source": "Trample, infect, indestructible\nIf Blightsteel Colossus would be put into a graveyard from anywhere, reveal Blightsteel Colossus and shuffle it into its owner's library instead.",
+  "statics": [
+   {
+    "prompt": "Trample, infect, indestructible"
+   },
+   {
+    "prompt": "If Blightsteel Colossus would be put into a graveyard from anywhere, reveal Blightsteel Colossus and shuffle it into its owner's library instead."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Blind Obedience": {
+  "name": "Blind Obedience",
+  "notes": "Extort drains every opponent still in: you gain 1 per opponent (count:opponents, the dummy's opponent count). The dummy's single life total loses 1. 'Opponents' artifacts and creatures enter tapped' is opponent-only.",
+  "source": "Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.)\nArtifacts and creatures your opponents control enter tapped.",
+  "status": "hand",
+  "triggers": [
+   {
+    "cost": {
+     "mana": "{W/B}"
+    },
+    "do": [
+     {
+      "oppLoseLife": 1
+     },
+     {
+      "gainLife": "count:opponents"
+     }
+    ],
+    "on": "cast",
+    "text": "Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.)"
+   }
+  ]
+ },
+ "Breaker of Armies": {
+  "name": "Breaker of Armies",
+  "source": "All creatures able to block this creature do so.",
+  "statics": [
+   {
+    "prompt": "All creatures able to block Breaker of Armies do so."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Claim Jumper": {
+  "name": "Claim Jumper",
+  "source": "Vigilance\nWhen this creature enters, if an opponent controls more lands than you, you may search your library for a Plains card and put it onto the battlefield tapped. Then if an opponent controls more lands than you, repeat this process once. If you search your library this way, shuffle.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "When this creature enters, if an opponent controls more lands than you, you may search your library for a Plains card and put it onto the battlefield tapped. Then if an opponent controls more lands than you, repeat this process once. If you search your library this way, shuffle."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, if an opponent controls more lands than you, you may search your library for a Plains card and put it onto the battlefield tapped. Then if an opponent controls more lands than you, repeat this process once. If you search your library this way, shuffle."
+   }
+  ]
+ },
+ "Cloudshift": {
+  "name": "Cloudshift",
+  "source": "Exile target creature you control, then return that card to the battlefield under your control.",
+  "spell": [
+   {
+    "prompt": "Exile target creature you control, then return that card to the battlefield under your control."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Commander's Sphere": {
+  "activated": [
+   {
+    "cost": {
+     "sacSelf": true
+    },
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "text": "Sacrifice this artifact: Draw a card."
+   }
+  ],
+  "name": "Commander's Sphere",
+  "source": "{T}: Add one mana of any color in your commander's color identity.\nSacrifice this artifact: Draw a card.",
+  "status": "auto"
+ },
+ "Council's Judgment": {
+  "name": "Council's Judgment",
+  "source": "Will of the council — Starting with you, each player votes for a nonland permanent you don't control. Exile each permanent with the most votes or tied for most votes.",
+  "spell": [
+   {
+    "prompt": "Starting with you, each player votes for a nonland permanent you don't control."
+   },
+   {
+    "prompt": "Exile each permanent with the most votes or tied for most votes."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Curious Colossus": {
+  "name": "Curious Colossus",
+  "source": "When this creature enters, each creature target opponent controls loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Each creature target opponent controls loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, each creature target opponent controls loses all abilities, becomes a Coward in addition to its other types, and has base power and toughness 1/1."
+   }
+  ]
+ },
+ "Dack Fayden, Helping Hand": {
+  "name": "Dack Fayden, Helping Hand",
+  "source": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have."
+     },
+     {
+      "prompt": "Put those creature cards onto the battlefield, then shuffle."
+     },
+     {
+      "prompt": "They're goaded for the rest of the game."
+     },
+     {
+      "prompt": "For each of those permanents, choose a different opponent."
+     },
+     {
+      "prompt": "Each opponent gains control of the permanent for which they were chosen."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When Dack Fayden enters, reveal cards from the top of your library until you reveal X creature cards, where X is the number of opponents you have. Put those creature cards onto the battlefield, then shuffle. They're goaded for the rest of the game. For each of those permanents, choose a different opponent. Each opponent gains control of the permanent for which they were chosen."
+   }
+  ]
+ },
+ "Darksteel Colossus": {
+  "name": "Darksteel Colossus",
+  "source": "Trample (This creature can deal excess combat damage to the player or planeswalker it's attacking.)\nIndestructible (Damage and effects that say \"destroy\" don't destroy this creature.)\nIf Darksteel Colossus would be put into a graveyard from anywhere, reveal Darksteel Colossus and shuffle it into its owner's library instead.",
+  "statics": [
+   {
+    "prompt": "If Darksteel Colossus would be put into a graveyard from anywhere, reveal Darksteel Colossus and shuffle it into its owner's library instead."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Dawn's Truce": {
+  "name": "Dawn's Truce",
+  "source": "Gift a card (You may promise an opponent a gift as you cast this spell. If you do, they draw a card before its other effects.)\nYou and permanents you control gain hexproof until end of turn. If the gift was promised, permanents you control also gain indestructible until end of turn.",
+  "spell": [
+   {
+    "prompt": "Gift a card"
+   },
+   {
+    "prompt": "You and permanents you control gain hexproof until end of turn."
+   },
+   {
+    "prompt": "If the gift was promised, permanents you control also gain indestructible until end of turn."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Duplicant": {
+  "name": "Duplicant",
+  "source": "Imprint — When this creature enters, you may exile target nontoken creature.\nAs long as a card exiled with this creature is a creature card, this creature has the power, toughness, and creature types of the last creature card exiled with it. It's still a Shapeshifter.",
+  "statics": [
+   {
+    "prompt": "As long as a card exiled with Duplicant is a creature card, Duplicant has the power, toughness, and creature types of the last creature card exiled with it."
+   },
+   {
+    "prompt": "It's still a Shapeshifter."
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "You may exile target nontoken creature."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "Imprint — When this creature enters, you may exile target nontoken creature."
+   }
+  ]
+ },
+ "Eiganjo, Seat of the Empire": {
+  "activated": [
+   {
+    "cost": {},
+    "do": [
+     {
+      "prompt": "Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control."
+     }
+    ],
+    "text": "Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control."
+   }
+  ],
+  "name": "Eiganjo, Seat of the Empire",
+  "source": "{T}: Add {W}.\nChannel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",
+  "status": "prompt"
+ },
+ "Everflowing Chalice": {
+  "name": "Everflowing Chalice",
+  "notes": "Multikicker mana is paid by hand. Auto-payment taps it for a single {C}; with 2+ charge counters add the rest through the mana pool.",
+  "source": "Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)\nThis artifact enters with a charge counter on it for each time it was kicked.\n{T}: Add {C} for each charge counter on this artifact.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "chooseNumber": {
+       "max": 6,
+       "min": 0,
+       "text": "Multikicker {2}: how many times did you kick it? (pay the extra {2}s by hand)"
+      }
+     },
+     {
+      "counters": {
+       "kind": "charge",
+       "n": {
+        "of": "chosen"
+       },
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This artifact enters with a charge counter on it for each time it was kicked."
+   }
+  ]
+ },
+ "Expedition Map": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}",
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "ramp": {
+       "filter": "land",
+       "to": "hand"
+      }
+     }
+    ],
+    "text": "{2}, {T}, Sacrifice this artifact: Search your library for a land card, reveal it, put it into your hand, then shuffle."
+   }
+  ],
+  "name": "Expedition Map",
+  "source": "{2}, {T}, Sacrifice this artifact: Search your library for a land card, reveal it, put it into your hand, then shuffle.",
+  "status": "auto"
+ },
+ "Flawless Maneuver": {
+  "altCost": {
+   "free": true,
+   "if": {
+    "commanderOnBf": true
+   }
+  },
+  "name": "Flawless Maneuver",
+  "source": "If you control a commander, you may cast this spell without paying its mana cost.\nCreatures you control gain indestructible until end of turn.",
+  "spell": [
+   {
+    "grant": {
+     "kw": [
+      "Indestructible"
+     ],
+     "target": "each-creature-you-control"
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Flicker of Fate": {
+  "name": "Flicker of Fate",
+  "source": "Exile target creature or enchantment, then return it to the battlefield under its owner's control.",
+  "spell": [
+   {
+    "prompt": "Exile target creature or enchantment, then return it to the battlefield under its owner's control."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Font of Mythos": {
+  "name": "Font of Mythos",
+  "source": "At the beginning of each player's draw step, that player draws two additional cards.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "At the beginning of each player's draw step, that player draws two additional cards."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "At the beginning of each player's draw step, that player draws two additional cards."
+   }
+  ]
+ },
+ "Galactus, Devourer of Worlds": {
+  "name": "Galactus, Devourer of Worlds",
+  "source": "Flying, trample, indestructible\nWhen Galactus enters, exile target permanent.\nInsatiable Hunger — Galactus attacks an opponent with the most life among your opponents each combat if able unless you control a creature named Silver Surfer, Galactus's Herald.",
+  "statics": [
+   {
+    "prompt": "Galactus attacks an opponent with the most life among your opponents each combat if able unless you control a creature named Silver Surfer, Galactus's Herald."
+   }
+  ],
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Exile target permanent."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When Galactus enters, exile target permanent."
+   }
+  ]
+ },
+ "Generous Gift": {
+  "name": "Generous Gift",
+  "notes": "Goldfish: the dummy controls no permanents, so the useful mode is your own permanent.",
+  "source": "Destroy target permanent. Its controller creates a 3/3 green Elephant creature token.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "destroy": {
+          "target": "any-you-control"
+         }
+        },
+        {
+         "token": {
+          "n": 1,
+          "name": "Elephant",
+          "power": 3,
+          "toughness": 3,
+          "types": [
+           "Creature",
+           "Elephant"
+          ]
+         }
+        }
+       ],
+       "label": "One of my permanents (I get the 3/3 Elephant)"
+      },
+      {
+       "do": [
+        {
+         "destroy": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's permanent (the dummy has none; it would get the Elephant)"
+      }
+     ],
+     "text": "Destroy target permanent. Its controller creates a 3/3 green Elephant creature token."
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Get Lost": {
+  "name": "Get Lost",
+  "source": "Destroy target creature, enchantment, or planeswalker. Its controller creates two Map tokens. (They're artifacts with \"{1}, {T}, Sacrifice this token: Target creature you control explores. Activate only as a sorcery.\")",
+  "spell": [
+   {
+    "prompt": "Destroy target creature, enchantment, or planeswalker."
+   },
+   {
+    "prompt": "Its controller creates two Map tokens."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Ghirapur Orrery": {
+  "name": "Ghirapur Orrery",
+  "notes": "Your side of the symmetric effects; the dummy has no turns.",
+  "source": "Each player may play an additional land on each of their turns.\nAt the beginning of each player's upkeep, if that player has no cards in hand, that player draws three cards.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "extraLand": 1
+     }
+    ],
+    "on": "turnStart",
+    "text": "Each player may play an additional land on each of their turns."
+   },
+   {
+    "do": [
+     {
+      "draw": 3
+     }
+    ],
+    "if": {
+     "handLe": 0
+    },
+    "on": "upkeep",
+    "text": "At the beginning of each player's upkeep, if that player has no cards in hand, that player draws three cards."
+   }
+  ]
+ },
+ "Gift of Estates": {
+  "name": "Gift of Estates",
+  "source": "If an opponent controls more lands than you, search your library for up to three Plains cards, reveal them, put them into your hand, then shuffle.",
+  "spell": [
+   {
+    "prompt": "If an opponent controls more lands than you, search your library for up to three Plains cards, reveal them, put them into your hand, then shuffle."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Grim Monolith": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{4}"
+    },
+    "do": [
+     {
+      "untap": {
+       "target": "self"
+      }
+     }
+    ],
+    "text": "{4}: Untap this artifact."
+   }
+  ],
+  "name": "Grim Monolith",
+  "source": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact.",
+  "statics": [
+   {
+    "noUntap": true,
+    "scope": "self",
+    "text": "This artifact doesn't untap during your untap step."
+   }
+  ],
+  "status": "auto"
+ },
+ "Hallowed Burial": {
+  "name": "Hallowed Burial",
+  "source": "Put all creatures on the bottom of their owners' libraries.",
+  "spell": [
+   {
+    "prompt": "Put all creatures on the bottom of their owners' libraries."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Hedron Archive": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}",
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "draw": 2
+     }
+    ],
+    "text": "{2}, {T}, Sacrifice this artifact: Draw two cards."
+   }
+  ],
+  "name": "Hedron Archive",
+  "source": "{T}: Add {C}{C}.\n{2}, {T}, Sacrifice this artifact: Draw two cards.",
+  "status": "auto"
+ },
+ "Homeward Path": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Each player gains control of all creatures they own."
+     }
+    ],
+    "text": "{T}: Each player gains control of all creatures they own."
+   }
+  ],
+  "name": "Homeward Path",
+  "source": "{T}: Add {C}.\n{T}: Each player gains control of all creatures they own.",
+  "status": "auto"
+ },
+ "Inspiring Overseer": {
+  "name": "Inspiring Overseer",
+  "source": "Flying\nWhen this creature enters, you gain 1 life and draw a card.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "gainLife": 1
+     },
+     {
+      "draw": 1
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, you gain 1 life and draw a card."
+   }
+  ]
+ },
+ "Kozilek, Butcher of Truth": {
+  "name": "Kozilek, Butcher of Truth",
+  "source": "When you cast this spell, draw four cards.\nAnnihilator 4 (Whenever this creature attacks, defending player sacrifices four permanents of their choice.)\nWhen Kozilek is put into a graveyard from anywhere, its owner shuffles their graveyard into their library.",
+  "statics": [
+   {
+    "prompt": "Annihilator 4"
+   }
+  ],
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 4
+     }
+    ],
+    "on": "cast",
+    "self": true,
+    "text": "When you cast this spell, draw four cards."
+   },
+   {
+    "do": [
+     {
+      "prompt": "When Kozilek is put into a graveyard from anywhere, its owner shuffles their graveyard into their library."
+     }
+    ],
+    "on": "dies",
+    "self": true,
+    "text": "When Kozilek is put into a graveyard from anywhere, its owner shuffles their graveyard into their library."
+   }
+  ]
+ },
+ "Land Tax": {
+  "name": "Land Tax",
+  "notes": "The dummy controls no lands, so the upkeep trigger never fires.",
+  "source": "At the beginning of your upkeep, if an opponent controls more lands than you, you may search your library for up to three basic land cards, reveal them, put them into your hand, then shuffle.",
+  "status": "hand"
+ },
+ "Loran of the Third Path": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "label": "Draw",
+    "text": "{T}: You and target opponent each draw a card."
+   }
+  ],
+  "name": "Loran of the Third Path",
+  "notes": "The dummy has no artifacts or enchantments (skip, or pick your own); its card is not modelled.",
+  "source": "Vigilance\nWhen Loran enters, destroy up to one target artifact or enchantment.\n{T}: You and target opponent each draw a card.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "destroy": {
+       "target": {
+        "optional": true,
+        "pick": {
+         "type": [
+          "Artifact",
+          "Enchantment"
+         ]
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When Loran enters, destroy up to one target artifact or enchantment."
+   }
+  ]
+ },
+ "Luminate Primordial": {
+  "name": "Luminate Primordial",
+  "source": "Vigilance\nWhen this creature enters, for each opponent, exile up to one target creature that player controls and that player gains life equal to its power.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "For each opponent, exile up to one target creature that player controls and that player gains life equal to its power."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, for each opponent, exile up to one target creature that player controls and that player gains life equal to its power."
+   }
+  ]
+ },
+ "Mana Vault": {
+  "name": "Mana Vault",
+  "source": "This artifact doesn't untap during your untap step.\nAt the beginning of your upkeep, you may pay {4}. If you do, untap this artifact.\nAt the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you.\n{T}: Add {C}{C}{C}.",
+  "statics": [
+   {
+    "noUntap": true,
+    "scope": "self",
+    "text": "This artifact doesn't untap during your untap step."
+   }
+  ],
+  "status": "hand",
+  "triggers": [
+   {
+    "cost": {
+     "mana": "{4}"
+    },
+    "do": [
+     {
+      "untap": {
+       "target": "self"
+      }
+     }
+    ],
+    "if": {
+     "youControl": {
+      "name": "Mana Vault",
+      "tapped": true
+     }
+    },
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, you may pay {4}. If you do, untap this artifact."
+   },
+   {
+    "do": [
+     {
+      "check": {
+       "do": [
+        {
+         "loseLife": 1
+        }
+       ],
+       "if": {
+        "youControl": {
+         "name": "Mana Vault",
+         "tapped": true
+        }
+       }
+      }
+     }
+    ],
+    "on": "drawStep",
+    "text": "At the beginning of your draw step, if this artifact is tapped, it deals 1 damage to you."
+   }
+  ]
+ },
+ "Marble Diamond": {
+  "name": "Marble Diamond",
+  "source": "This artifact enters tapped.\n{T}: Add {W}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This artifact enters tapped."
+   }
+  ]
+ },
+ "March of Otherworldly Light": {
+  "name": "March of Otherworldly Light",
+  "source": "As an additional cost to cast this spell, you may exile any number of white cards from your hand. This spell costs {2} less to cast for each card exiled this way.\nExile target artifact, creature, or enchantment with mana value X or less.",
+  "spell": [
+   {
+    "prompt": "As an additional cost to cast this spell, you may exile any number of white cards from your hand."
+   },
+   {
+    "prompt": "This spell costs {2} less to cast for each card exiled this way."
+   },
+   {
+    "prompt": "Exile target artifact, creature, or enchantment with mana value X or less."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Meteor Golem": {
+  "name": "Meteor Golem",
+  "source": "When this creature enters, destroy target nonland permanent an opponent controls.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Destroy target nonland permanent an opponent controls."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, destroy target nonland permanent an opponent controls."
+   }
+  ]
+ },
+ "Mikokoro, Center of the Sea": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Each player draws a card."
+     }
+    ],
+    "text": "{2}, {T}: Each player draws a card."
+   }
+  ],
+  "name": "Mikokoro, Center of the Sea",
+  "source": "{T}: Add {C}.\n{2}, {T}: Each player draws a card.",
+  "status": "auto"
+ },
+ "Mind Stone": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}",
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "text": "{1}, {T}, Sacrifice this artifact: Draw a card."
+   }
+  ],
+  "name": "Mind Stone",
+  "source": "{T}: Add {C}.\n{1}, {T}, Sacrifice this artifact: Draw a card.",
+  "status": "auto"
+ },
+ "Monologue Tax": {
+  "name": "Monologue Tax",
+  "source": "Whenever an opponent casts their second spell each turn, you create a Treasure token.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent casts their second spell each turn, you create a Treasure token."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent casts their second spell each turn, you create a Treasure token."
+   }
+  ]
+ },
+ "Myriad Landscape": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{2}",
+     "sacSelf": true,
+     "tap": true
+    },
+    "do": [
+     {
+      "choice": {
+       "options": [
+        {
+         "do": [
+          {
+           "ramp": {
+            "filter": {
+             "basic": true,
+             "subtype": "Plains"
+            },
+            "n": 2,
+            "tapped": true
+           }
+          }
+         ],
+         "label": "Plains"
+        },
+        {
+         "do": [
+          {
+           "ramp": {
+            "filter": {
+             "basic": true,
+             "subtype": "Island"
+            },
+            "n": 2,
+            "tapped": true
+           }
+          }
+         ],
+         "label": "Island"
+        },
+        {
+         "do": [
+          {
+           "ramp": {
+            "filter": {
+             "basic": true,
+             "subtype": "Swamp"
+            },
+            "n": 2,
+            "tapped": true
+           }
+          }
+         ],
+         "label": "Swamp"
+        },
+        {
+         "do": [
+          {
+           "ramp": {
+            "filter": {
+             "basic": true,
+             "subtype": "Mountain"
+            },
+            "n": 2,
+            "tapped": true
+           }
+          }
+         ],
+         "label": "Mountain"
+        },
+        {
+         "do": [
+          {
+           "ramp": {
+            "filter": {
+             "basic": true,
+             "subtype": "Forest"
+            },
+            "n": 2,
+            "tapped": true
+           }
+          }
+         ],
+         "label": "Forest"
+        }
+       ],
+       "text": "Choose the land type they share."
+      }
+     }
+    ],
+    "label": "Fetch 2",
+    "text": "{2}, {T}, Sacrifice this land: Search your library for up to two basic land cards that share a land type, put them onto the battlefield tapped, then shuffle."
+   }
+  ],
+  "name": "Myriad Landscape",
+  "source": "This land enters tapped.\n{T}: Add {C}.\n{2}, {T}, Sacrifice this land: Search your library for up to two basic land cards that share a land type, put them onto the battlefield tapped, then shuffle.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This land enters tapped."
+   }
+  ]
+ },
+ "Mystifying Maze": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{4}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Exile target attacking creature an opponent controls."
+     },
+     {
+      "prompt": "At the beginning of the next end step, return it to the battlefield tapped under its owner's control."
+     }
+    ],
+    "text": "{4}, {T}: Exile target attacking creature an opponent controls. At the beginning of the next end step, return it to the battlefield tapped under its owner's control."
+   }
+  ],
+  "name": "Mystifying Maze",
+  "source": "{T}: Add {C}.\n{4}, {T}: Exile target attacking creature an opponent controls. At the beginning of the next end step, return it to the battlefield tapped under its owner's control.",
+  "status": "auto"
+ },
+ "Pathrazer of Ulamog": {
+  "name": "Pathrazer of Ulamog",
+  "source": "Annihilator 3 (Whenever this creature attacks, defending player sacrifices three permanents of their choice.)\nThis creature can't be blocked except by three or more creatures.",
+  "statics": [
+   {
+    "prompt": "Annihilator 3"
+   },
+   {
+    "prompt": "Pathrazer of Ulamog can't be blocked except by three or more creatures."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Plains": {
+  "name": "Plains",
+  "source": "({T}: Add {W}.)",
+  "status": "auto"
+ },
+ "Reliquary Tower": {
+  "name": "Reliquary Tower",
+  "source": "You have no maximum hand size.\n{T}: Add {C}.",
+  "statics": [
+   {
+    "noMaxHand": true,
+    "text": "You have no maximum hand size."
+   }
+  ],
+  "status": "hand"
+ },
+ "Resolute Archangel": {
+  "name": "Resolute Archangel",
+  "source": "Flying\nWhen this creature enters, if your life total is less than your starting life total, it becomes equal to your starting life total.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "When this creature enters, if your life total is less than your starting life total, it becomes equal to your starting life total."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, if your life total is less than your starting life total, it becomes equal to your starting life total."
+   }
+  ]
+ },
+ "Sandstone Oracle": {
+  "name": "Sandstone Oracle",
+  "source": "Flying\nWhen this creature enters, choose an opponent. If that player has more cards in hand than you, draw cards equal to the difference.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Choose an opponent."
+     },
+     {
+      "prompt": "If that player has more cards in hand than you, draw cards equal to the difference."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, choose an opponent. If that player has more cards in hand than you, draw cards equal to the difference."
+   }
+  ]
+ },
+ "Scroll Rack": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}",
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Exile any number of cards from your hand face down."
+     },
+     {
+      "prompt": "Put that many cards from the top of your library into your hand."
+     },
+     {
+      "prompt": "Then look at the exiled cards and put them on top of your library in any order."
+     }
+    ],
+    "text": "{1}, {T}: Exile any number of cards from your hand face down. Put that many cards from the top of your library into your hand. Then look at the exiled cards and put them on top of your library in any order."
+   }
+  ],
+  "name": "Scroll Rack",
+  "source": "{1}, {T}: Exile any number of cards from your hand face down. Put that many cards from the top of your library into your hand. Then look at the exiled cards and put them on top of your library in any order.",
+  "status": "auto"
+ },
+ "Sensei's Divining Top": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{1}"
+    },
+    "do": [
+     {
+      "prompt": "Look at the top three cards of your library, then put them back in any order."
+     }
+    ],
+    "text": "{1}: Look at the top three cards of your library, then put them back in any order."
+   },
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Draw a card, then put Sensei's Divining Top on top of its owner's library."
+     }
+    ],
+    "text": "{T}: Draw a card, then put this artifact on top of its owner's library."
+   }
+  ],
+  "name": "Sensei's Divining Top",
+  "source": "{1}: Look at the top three cards of your library, then put them back in any order.\n{T}: Draw a card, then put this artifact on top of its owner's library.",
+  "status": "auto"
+ },
+ "Solemn Simulacrum": {
+  "name": "Solemn Simulacrum",
+  "source": "When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.\nWhen this creature dies, you may draw a card.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "ramp": {
+       "filter": "basic",
+       "tapped": true
+      }
+     }
+    ],
+    "on": "enters",
+    "optional": true,
+    "self": true,
+    "text": "When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle."
+   },
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "on": "dies",
+    "optional": true,
+    "self": true,
+    "text": "When this creature dies, you may draw a card."
+   }
+  ]
+ },
+ "Spirited Companion": {
+  "name": "Spirited Companion",
+  "source": "When this creature enters, draw a card.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "draw": 1
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, draw a card."
+   }
+  ]
+ },
+ "Stroke of Midnight": {
+  "name": "Stroke of Midnight",
+  "source": "Destroy target nonland permanent. Its controller creates a 1/1 white Human creature token.",
+  "spell": [
+   {
+    "choice": {
+     "options": [
+      {
+       "do": [
+        {
+         "destroy": {
+          "target": {
+           "pick": {
+            "nonland": true
+           }
+          }
+         }
+        },
+        {
+         "token": {
+          "n": 1,
+          "name": "Human",
+          "power": 1,
+          "toughness": 1,
+          "types": [
+           "Creature",
+           "Human"
+          ]
+         }
+        }
+       ],
+       "label": "One of my permanents (I get the 1/1 Human)"
+      },
+      {
+       "do": [
+        {
+         "destroy": {
+          "target": "opponent"
+         }
+        }
+       ],
+       "label": "An opponent's permanent (the dummy has none; it would get the Human)"
+      }
+     ],
+     "text": "Destroy target nonland permanent. Its controller creates a 1/1 white Human creature token."
+    }
+   }
+  ],
+  "status": "hand"
+ },
+ "Sun Titan": {
+  "name": "Sun Titan",
+  "source": "Vigilance\nWhenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "You may return target permanent card with mana value 3 or less from your graveyard to the battlefield."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "Whenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield."
+   },
+   {
+    "do": [
+     {
+      "prompt": "You may return target permanent card with mana value 3 or less from your graveyard to the battlefield."
+     }
+    ],
+    "on": "attacks",
+    "self": true,
+    "text": "Whenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield."
+   }
+  ]
+ },
+ "Sunblast Angel": {
+  "name": "Sunblast Angel",
+  "notes": "Destroys your own tapped creatures (e.g. after attacking); indestructible ones survive.",
+  "source": "Flying\nWhen this creature enters, destroy all tapped creatures.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "destroy": {
+       "target": {
+        "each": {
+         "creature": true,
+         "tapped": true
+        }
+       }
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this creature enters, destroy all tapped creatures."
+   }
+  ]
+ },
+ "Temple Bell": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "Each player draws a card."
+     }
+    ],
+    "text": "{T}: Each player draws a card."
+   }
+  ],
+  "name": "Temple Bell",
+  "source": "{T}: Each player draws a card.",
+  "status": "auto"
+ },
+ "The One Ring": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "counters": {
+       "kind": "burden",
+       "n": 1,
+       "target": "self"
+      }
+     },
+     {
+      "draw": {
+       "of": "this",
+       "stat": "counters.burden"
+      }
+     }
+    ],
+    "label": "Burden",
+    "text": "{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring."
+   }
+  ],
+  "name": "The One Ring",
+  "notes": "Protection from everything only matters against an opponent.",
+  "source": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+  "status": "hand",
+  "triggers": [
+   {
+    "do": [
+     {
+      "loseLife": {
+       "of": "this",
+       "stat": "counters.burden"
+      }
+     }
+    ],
+    "on": "upkeep",
+    "text": "At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring."
+   }
+  ]
+ },
+ "Thought Vessel": {
+  "name": "Thought Vessel",
+  "source": "You have no maximum hand size.\n{T}: Add {C}.",
+  "statics": [
+   {
+    "noMaxHand": true,
+    "text": "You have no maximum hand size."
+   }
+  ],
+  "status": "hand"
+ },
+ "Thran Dynamo": {
+  "name": "Thran Dynamo",
+  "source": "{T}: Add {C}{C}{C}.",
+  "status": "auto"
+ },
+ "Ulamog's Crusher": {
+  "name": "Ulamog's Crusher",
+  "source": "Annihilator 2 (Whenever this creature attacks, defending player sacrifices two permanents of their choice.)\nThis creature attacks each combat if able.",
+  "statics": [
+   {
+    "prompt": "Annihilator 2"
+   },
+   {
+    "prompt": "Ulamog's Crusher attacks each combat if able."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Urza's Saga": {
+  "name": "Urza's Saga",
+  "source": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — This Saga gains \"{T}: Add {C}.\"\nII — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'\"\nIII — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "Urza's Saga gains \"{T}: Add {C}.\""
+     }
+    ],
+    "n": 1,
+    "on": "chapter",
+    "text": "I — This Saga gains \"{T}: Add {C}.\""
+   },
+   {
+    "do": [
+     {
+      "prompt": "Urza's Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'\""
+     }
+    ],
+    "n": 2,
+    "on": "chapter",
+    "text": "II — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'\""
+   },
+   {
+    "do": [
+     {
+      "prompt": "Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle."
+     }
+    ],
+    "n": 3,
+    "on": "chapter",
+    "text": "III — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle."
+   }
+  ]
+ },
+ "Vanquish the Horde": {
+  "name": "Vanquish the Horde",
+  "source": "This spell costs {1} less to cast for each creature on the battlefield.\nDestroy all creatures.",
+  "spell": [
+   {
+    "prompt": "This spell costs {1} less to cast for each creature on the battlefield."
+   },
+   {
+    "destroy": {
+     "target": {
+      "each": {
+       "creature": true
+      }
+     }
+    }
+   }
+  ],
+  "status": "auto"
+ },
+ "Victory Chimes": {
+  "activated": [
+   {
+    "cost": {
+     "tap": true
+    },
+    "do": [
+     {
+      "prompt": "A player of your choice adds {C}."
+     }
+    ],
+    "text": "{T}: A player of your choice adds {C}."
+   }
+  ],
+  "name": "Victory Chimes",
+  "source": "Untap this artifact during each other player's untap step.\n{T}: A player of your choice adds {C}.",
+  "statics": [
+   {
+    "prompt": "Untap Victory Chimes during each other player's untap step."
+   }
+  ],
+  "status": "auto"
+ },
+ "War Room": {
+  "activated": [
+   {
+    "cost": {
+     "mana": "{3}",
+     "tap": true
+    },
+    "do": [
+     {
+      "choice": {
+       "options": [
+        {
+         "do": [
+          {
+           "loseLife": 1
+          },
+          {
+           "draw": 1
+          }
+         ],
+         "label": "1 colour (e.g. Ghalta, Giada): pay 1 life"
+        },
+        {
+         "do": [
+          {
+           "loseLife": 2
+          },
+          {
+           "draw": 1
+          }
+         ],
+         "label": "2 colours (e.g. Killian): pay 2 life"
+        },
+        {
+         "do": [
+          {
+           "loseLife": 3
+          },
+          {
+           "draw": 1
+          }
+         ],
+         "label": "3 colours: pay 3 life"
+        }
+       ],
+       "text": "Pay life equal to the number of colors in your commanders' color identity:"
+      }
+     }
+    ],
+    "label": "Draw",
+    "text": "{3}, {T}, Pay life equal to the number of colors in your commanders' color identity: Draw a card."
+   }
+  ],
+  "name": "War Room",
+  "notes": "The life payment depends on the deck's commander (War Room is shared by mono- and two-colour decks), so the colour count is picked on activation.",
+  "source": "{T}: Add {C}.\n{3}, {T}, Pay life equal to the number of colors in your commanders' color identity: Draw a card.",
+  "status": "hand"
+ },
+ "Wedding Ring": {
+  "name": "Wedding Ring",
+  "source": "When this artifact enters, if it was cast, target opponent creates a token that's a copy of it.\nWhenever an opponent who controls an artifact named Wedding Ring draws a card during their turn, you draw a card.\nWhenever an opponent who controls an artifact named Wedding Ring gains life during their turn, you gain that much life.",
+  "status": "prompt",
+  "triggers": [
+   {
+    "do": [
+     {
+      "prompt": "When this artifact enters, if it was cast, target opponent creates a token that's a copy of it."
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "When this artifact enters, if it was cast, target opponent creates a token that's a copy of it."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent who controls an artifact named Wedding Ring draws a card during their turn, you draw a card."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent who controls an artifact named Wedding Ring draws a card during their turn, you draw a card."
+   },
+   {
+    "do": [
+     {
+      "prompt": "Whenever an opponent who controls an artifact named Wedding Ring gains life during their turn, you gain that much life."
+     }
+    ],
+    "filter": {
+     "controller": "opp"
+    },
+    "on": "cast",
+    "text": "Whenever an opponent who controls an artifact named Wedding Ring gains life during their turn, you gain that much life."
+   }
+  ]
+ },
+ "Winds of Abandon": {
+  "name": "Winds of Abandon",
+  "source": "Exile target creature you don't control. For each creature exiled this way, its controller searches their library for a basic land card. Those players put those cards onto the battlefield tapped, then shuffle.\nOverload {4}{W}{W} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+  "spell": [
+   {
+    "prompt": "Exile target creature you don't control."
+   },
+   {
+    "prompt": "For each creature exiled this way, its controller searches their library for a basic land card."
+   },
+   {
+    "prompt": "Those players put those cards onto the battlefield tapped, then shuffle."
+   }
+  ],
+  "status": "prompt"
+ },
+ "Worn Powerstone": {
+  "name": "Worn Powerstone",
+  "source": "This artifact enters tapped.\n{T}: Add {C}{C}.",
+  "status": "auto",
+  "triggers": [
+   {
+    "do": [
+     {
+      "tap": {
+       "target": "self"
+      }
+     }
+    ],
+    "on": "enters",
+    "self": true,
+    "text": "This artifact enters tapped."
+   }
+  ]
+ },
+ "Wrath of God": {
+  "name": "Wrath of God",
+  "source": "Destroy all creatures. They can't be regenerated.",
+  "spell": [
+   {
+    "destroy": {
+     "target": {
+      "each": {
+       "creature": true
+      }
+     }
+    }
+   },
+   {
+    "prompt": "They can't be regenerated."
+   }
+  ],
+  "status": "auto"
+ },
+ "Zetalpa, Primal Dawn": {
+  "name": "Zetalpa, Primal Dawn",
+  "source": "Flying, double strike, vigilance, trample, indestructible",
+  "status": "auto"
+ }
+}

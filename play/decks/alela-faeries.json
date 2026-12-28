@@ -1,0 +1,2893 @@
+{
+ "slug": "alela-faeries",
+ "name": "Alela's Faeries",
+ "commander": "Alela, Artful Provocateur",
+ "colors": "Esper",
+ "arch": "Faeries / Artifacts & Enchantments",
+ "accent": "#9d8cf0",
+ "pips": [
+  "W",
+  "U",
+  "B"
+ ],
+ "bracket": "4",
+ "art": "https://cards.scryfall.io/art_crop/front/a/b/abc9e41e-fd03-4b6f-8f44-17ba94fa44f5.jpg?1783923236",
+ "list": [
+  {
+   "section": "Commander",
+   "n": 1,
+   "name": "Alela, Artful Provocateur"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Esper Sentinel"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Baleful Strix"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Bitterbloom Bearer"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Etherium Sculptor"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Faerie Mastermind"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Obyra, Dreaming Duelist"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Ornithopter of Paradise"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Spellstutter Sprite"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "The Reality Chip"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Brazen Borrower // Petty Theft"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Scion of Oona"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Tegwyll, Duke of Splendor"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Alela, Cunning Conqueror"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Enduring Curiosity"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "High Fae Trickster"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Roaming Throne"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Talion, the Kindly Lord"
+  },
+  {
+   "section": "Creatures",
+   "n": 1,
+   "name": "Sephara, Sky's Blade"
+  },
+  {
+   "section": "Planeswalkers",
+   "n": 1,
+   "name": "Teferi, Time Raveler"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Path to Exile"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Swan Song"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Swords to Plowshares"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Counterspell"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Cyclonic Rift"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Dovin's Veto"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Spell Stutter"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Fierce Guardianship"
+  },
+  {
+   "section": "Instants",
+   "n": 1,
+   "name": "Teferi's Protection"
+  },
+  {
+   "section": "Sorceries",
+   "n": 1,
+   "name": "Demonic Tutor"
+  },
+  {
+   "section": "Sorceries",
+   "n": 1,
+   "name": "Idyllic Tutor"
+  },
+  {
+   "section": "Sorceries",
+   "n": 1,
+   "name": "Distant Melody"
+  },
+  {
+   "section": "Sorceries",
+   "n": 1,
+   "name": "Supreme Verdict"
+  },
+  {
+   "section": "Sorceries",
+   "n": 1,
+   "name": "Kindred Dominance"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Sensei's Divining Top"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Skullclamp"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Sol Ring"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Arcane Signet"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Azorius Signet"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Dimir Signet"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Fellwar Stone"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Lightning Greaves"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Orzhov Signet"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Swiftfoot Boots"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Talisman of Dominance"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Talisman of Hierarchy"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Talisman of Progress"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Thought Vessel"
+  },
+  {
+   "section": "Artifacts",
+   "n": 1,
+   "name": "Bident of Thassa"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Mystic Remora"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "All That Glitters"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Bitterblossom"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Blind Obedience"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Darksteel Mutation"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Favorable Winds"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Flowering of the White Tree"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Intangible Virtue"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Black Market Connections"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Etchings of the Chosen"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Ghostly Prison"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Phyrexian Arena"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Propaganda"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Rhystic Study"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Anointed Procession"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Reconnaissance Mission"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Smothering Tithe"
+  },
+  {
+   "section": "Enchantments",
+   "n": 1,
+   "name": "Kindred Discovery"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Academy Ruins"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Adarkar Wastes"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Arcane Sanctum"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Caves of Koilos"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Command Tower"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Deserted Beach"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Drowned Catacomb"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Exotic Orchard"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Flooded Strand"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Glacial Fortress"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Godless Shrine"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Hall of Heliod's Generosity"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Hallowed Fountain"
+  },
+  {
+   "section": "Lands",
+   "n": 4,
+   "name": "Island"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Isolated Chapel"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Marsh Flats"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Morphic Pool"
+  },
+  {
+   "section": "Lands",
+   "n": 3,
+   "name": "Plains"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Polluted Delta"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Prairie Stream"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Raffine's Tower"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Reliquary Tower"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Sea of Clouds"
+  },
+  {
+   "section": "Lands",
+   "n": 3,
+   "name": "Swamp"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Vault of Champions"
+  },
+  {
+   "section": "Lands",
+   "n": 1,
+   "name": "Watery Grave"
+  }
+ ],
+ "cards": {
+  "Academy Ruins": {
+   "name": "Academy Ruins",
+   "id": "a95b7645-154f-4904-bf71-db7eb24d4df2",
+   "set": "2xm",
+   "cn": "309",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Legendary Land",
+   "oracle_text": "{T}: Add {C}.\n{1}{U}, {T}: Put target artifact card from your graveyard on top of your library.",
+   "colors": [],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "C"
+   ],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/9/a95b7645-154f-4904-bf71-db7eb24d4df2.jpg?1783930087",
+    "normal": "https://cards.scryfall.io/normal/front/a/9/a95b7645-154f-4904-bf71-db7eb24d4df2.jpg?1783930087",
+    "art": "https://cards.scryfall.io/art_crop/front/a/9/a95b7645-154f-4904-bf71-db7eb24d4df2.jpg?1783930087"
+   }
+  },
+  "Adarkar Wastes": {
+   "name": "Adarkar Wastes",
+   "id": "42e0aa15-639a-4e88-9bd8-ce5e7c7d7649",
+   "set": "eoc",
+   "cn": "147",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {U}. This land deals 1 damage to you.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "C",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/2/42e0aa15-639a-4e88-9bd8-ce5e7c7d7649.jpg?1783906017",
+    "normal": "https://cards.scryfall.io/normal/front/4/2/42e0aa15-639a-4e88-9bd8-ce5e7c7d7649.jpg?1783906017",
+    "art": "https://cards.scryfall.io/art_crop/front/4/2/42e0aa15-639a-4e88-9bd8-ce5e7c7d7649.jpg?1783906017"
+   }
+  },
+  "Alela, Artful Provocateur": {
+   "name": "Alela, Artful Provocateur",
+   "id": "abc9e41e-fd03-4b6f-8f44-17ba94fa44f5",
+   "set": "ncc",
+   "cn": "325",
+   "mana_cost": "{1}{W}{U}{B}",
+   "cmc": 4.0,
+   "type_line": "Legendary Creature — Faerie Warlock",
+   "oracle_text": "Flying, deathtouch, lifelink\nOther creatures you control with flying get +1/+0.\nWhenever you cast an artifact or enchantment spell, create a 1/1 blue Faerie creature token with flying.",
+   "colors": [
+    "B",
+    "U",
+    "W"
+   ],
+   "color_identity": [
+    "B",
+    "U",
+    "W"
+   ],
+   "keywords": [
+    "Deathtouch",
+    "Flying",
+    "Lifelink"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/b/abc9e41e-fd03-4b6f-8f44-17ba94fa44f5.jpg?1783923236",
+    "normal": "https://cards.scryfall.io/normal/front/a/b/abc9e41e-fd03-4b6f-8f44-17ba94fa44f5.jpg?1783923236",
+    "art": "https://cards.scryfall.io/art_crop/front/a/b/abc9e41e-fd03-4b6f-8f44-17ba94fa44f5.jpg?1783923236"
+   },
+   "power": "2",
+   "toughness": "3"
+  },
+  "Alela, Cunning Conqueror": {
+   "name": "Alela, Cunning Conqueror",
+   "id": "79ba5c35-6e5c-406a-b95f-844d5ec296ab",
+   "set": "woc",
+   "cn": "3",
+   "mana_cost": "{2}{U}{B}",
+   "cmc": 4.0,
+   "type_line": "Legendary Creature — Faerie Warlock",
+   "oracle_text": "Flying\nWhenever you cast your first spell during each opponent's turn, create a 1/1 black Faerie Rogue creature token with flying.\nWhenever one or more Faeries you control deal combat damage to a player, goad target creature that player controls.",
+   "colors": [
+    "B",
+    "U"
+   ],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Goad"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/7/9/79ba5c35-6e5c-406a-b95f-844d5ec296ab.jpg?1783914990",
+    "normal": "https://cards.scryfall.io/normal/front/7/9/79ba5c35-6e5c-406a-b95f-844d5ec296ab.jpg?1783914990",
+    "art": "https://cards.scryfall.io/art_crop/front/7/9/79ba5c35-6e5c-406a-b95f-844d5ec296ab.jpg?1783914990"
+   },
+   "power": "2",
+   "toughness": "4"
+  },
+  "All That Glitters": {
+   "name": "All That Glitters",
+   "id": "5fc0b82a-f943-4330-b9e7-bb4527354bfd",
+   "set": "cmm",
+   "cn": "9",
+   "mana_cost": "{1}{W}",
+   "cmc": 2.0,
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Enchant creature\nEnchanted creature gets +1/+1 for each artifact and/or enchantment you control.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/5/f/5fc0b82a-f943-4330-b9e7-bb4527354bfd.jpg?1783915728",
+    "normal": "https://cards.scryfall.io/normal/front/5/f/5fc0b82a-f943-4330-b9e7-bb4527354bfd.jpg?1783915728",
+    "art": "https://cards.scryfall.io/art_crop/front/5/f/5fc0b82a-f943-4330-b9e7-bb4527354bfd.jpg?1783915728"
+   }
+  },
+  "Anointed Procession": {
+   "name": "Anointed Procession",
+   "id": "9a52c265-6920-4929-ba0a-70da08df01f1",
+   "set": "akh",
+   "cn": "2",
+   "mana_cost": "{3}{W}",
+   "cmc": 4.0,
+   "type_line": "Enchantment",
+   "oracle_text": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.jpg?1783936544",
+    "normal": "https://cards.scryfall.io/normal/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.jpg?1783936544",
+    "art": "https://cards.scryfall.io/art_crop/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.jpg?1783936544"
+   }
+  },
+  "Arcane Sanctum": {
+   "name": "Arcane Sanctum",
+   "id": "c75eeb97-3249-4762-84b0-387f27fb255f",
+   "set": "dsc",
+   "cn": "259",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped.\n{T}: Add {W}, {U}, or {B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/c/7/c75eeb97-3249-4762-84b0-387f27fb255f.jpg?1783909581",
+    "normal": "https://cards.scryfall.io/normal/front/c/7/c75eeb97-3249-4762-84b0-387f27fb255f.jpg?1783909581",
+    "art": "https://cards.scryfall.io/art_crop/front/c/7/c75eeb97-3249-4762-84b0-387f27fb255f.jpg?1783909581"
+   }
+  },
+  "Arcane Signet": {
+   "name": "Arcane Signet",
+   "id": "c6b6117c-faab-4bbb-b851-07bd8061ef03",
+   "set": "frc",
+   "cn": "20",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "G",
+    "R",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+    "normal": "https://cards.scryfall.io/normal/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+    "art": "https://cards.scryfall.io/art_crop/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435"
+   }
+  },
+  "Azorius Signet": {
+   "name": "Azorius Signet",
+   "id": "af690536-b0bc-4d85-8bb8-f6856b9f927b",
+   "set": "frc",
+   "cn": "53",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{1}, {T}: Add {W}{U}.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/f/af690536-b0bc-4d85-8bb8-f6856b9f927b.jpg?1789599829",
+    "normal": "https://cards.scryfall.io/normal/front/a/f/af690536-b0bc-4d85-8bb8-f6856b9f927b.jpg?1789599829",
+    "art": "https://cards.scryfall.io/art_crop/front/a/f/af690536-b0bc-4d85-8bb8-f6856b9f927b.jpg?1789599829"
+   }
+  },
+  "Baleful Strix": {
+   "name": "Baleful Strix",
+   "id": "be8439e6-f779-49f0-806a-b04995697a6a",
+   "set": "otc",
+   "cn": "215",
+   "mana_cost": "{U}{B}",
+   "cmc": 2.0,
+   "type_line": "Artifact Creature — Bird",
+   "oracle_text": "Flying, deathtouch\nWhen this creature enters, draw a card.",
+   "colors": [
+    "B",
+    "U"
+   ],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [
+    "Deathtouch",
+    "Flying"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/e/be8439e6-f779-49f0-806a-b04995697a6a.jpg?1783911902",
+    "normal": "https://cards.scryfall.io/normal/front/b/e/be8439e6-f779-49f0-806a-b04995697a6a.jpg?1783911902",
+    "art": "https://cards.scryfall.io/art_crop/front/b/e/be8439e6-f779-49f0-806a-b04995697a6a.jpg?1783911902"
+   },
+   "power": "1",
+   "toughness": "1"
+  },
+  "Bident of Thassa": {
+   "name": "Bident of Thassa",
+   "id": "94751d5e-7693-44af-b1b5-e440677dc7a2",
+   "set": "lcc",
+   "cn": "146",
+   "mana_cost": "{2}{U}{U}",
+   "cmc": 4.0,
+   "type_line": "Legendary Enchantment Artifact",
+   "oracle_text": "Whenever a creature you control deals combat damage to a player, you may draw a card.\n{1}{U}, {T}: Creatures your opponents control attack this turn if able.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/4/94751d5e-7693-44af-b1b5-e440677dc7a2.jpg?1783913890",
+    "normal": "https://cards.scryfall.io/normal/front/9/4/94751d5e-7693-44af-b1b5-e440677dc7a2.jpg?1783913890",
+    "art": "https://cards.scryfall.io/art_crop/front/9/4/94751d5e-7693-44af-b1b5-e440677dc7a2.jpg?1783913890"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "name": "Bitterbloom Bearer",
+   "id": "7127164d-f2a3-4d79-b6db-93507ff5ab47",
+   "set": "ecl",
+   "cn": "88",
+   "mana_cost": "{B}{B}",
+   "cmc": 2.0,
+   "type_line": "Creature — Faerie Rogue",
+   "oracle_text": "Flash\nFlying\nAt the beginning of your upkeep, you lose 1 life and create a 1/1 blue and black Faerie creature token with flying.",
+   "colors": [
+    "B"
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/7/1/7127164d-f2a3-4d79-b6db-93507ff5ab47.jpg?1783904470",
+    "normal": "https://cards.scryfall.io/normal/front/7/1/7127164d-f2a3-4d79-b6db-93507ff5ab47.jpg?1783904470",
+    "art": "https://cards.scryfall.io/art_crop/front/7/1/7127164d-f2a3-4d79-b6db-93507ff5ab47.jpg?1783904470"
+   },
+   "power": "1",
+   "toughness": "1"
+  },
+  "Bitterblossom": {
+   "name": "Bitterblossom",
+   "id": "b9640cbf-b016-410e-9eff-e8924883517b",
+   "set": "2x2",
+   "cn": "69",
+   "mana_cost": "{1}{B}",
+   "cmc": 2.0,
+   "type_line": "Kindred Enchantment — Faerie",
+   "oracle_text": "At the beginning of your upkeep, you lose 1 life and create a 1/1 black Faerie Rogue creature token with flying.",
+   "colors": [
+    "B"
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/9/b9640cbf-b016-410e-9eff-e8924883517b.jpg?1783921908",
+    "normal": "https://cards.scryfall.io/normal/front/b/9/b9640cbf-b016-410e-9eff-e8924883517b.jpg?1783921908",
+    "art": "https://cards.scryfall.io/art_crop/front/b/9/b9640cbf-b016-410e-9eff-e8924883517b.jpg?1783921908"
+   }
+  },
+  "Black Market Connections": {
+   "name": "Black Market Connections",
+   "id": "9d9ca869-e68a-4f53-9f52-85c714dac6f3",
+   "set": "msc",
+   "cn": "155",
+   "mana_cost": "{2}{B}",
+   "cmc": 3.0,
+   "type_line": "Enchantment",
+   "oracle_text": "At the beginning of your first main phase, choose one or more —\n• Sell Contraband — Create a Treasure token. You lose 1 life.\n• Buy Information — Draw a card. You lose 2 life.\n• Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose 3 life. (It is every creature type.)",
+   "colors": [
+    "B"
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [
+    "Hire a Mercenary",
+    "Treasure",
+    "Sell Contraband",
+    "Buy Information"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/d/9d9ca869-e68a-4f53-9f52-85c714dac6f3.jpg?1783903238",
+    "normal": "https://cards.scryfall.io/normal/front/9/d/9d9ca869-e68a-4f53-9f52-85c714dac6f3.jpg?1783903238",
+    "art": "https://cards.scryfall.io/art_crop/front/9/d/9d9ca869-e68a-4f53-9f52-85c714dac6f3.jpg?1783903238"
+   }
+  },
+  "Blind Obedience": {
+   "name": "Blind Obedience",
+   "id": "d859e1f9-feb3-497a-af0b-f74fee46861f",
+   "set": "rvr",
+   "cn": "9",
+   "mana_cost": "{1}{W}",
+   "cmc": 2.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.)\nArtifacts and creatures your opponents control enter tapped.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Extort"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/d/8/d859e1f9-feb3-497a-af0b-f74fee46861f.jpg?1783913350",
+    "normal": "https://cards.scryfall.io/normal/front/d/8/d859e1f9-feb3-497a-af0b-f74fee46861f.jpg?1783913350",
+    "art": "https://cards.scryfall.io/art_crop/front/d/8/d859e1f9-feb3-497a-af0b-f74fee46861f.jpg?1783913350"
+   }
+  },
+  "Caves of Koilos": {
+   "name": "Caves of Koilos",
+   "id": "ca814c7c-9908-4727-b556-3f85bfd653ca",
+   "set": "frc",
+   "cn": "66",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {B}. This land deals 1 damage to you.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "C",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/c/a/ca814c7c-9908-4727-b556-3f85bfd653ca.jpg?1789599896",
+    "normal": "https://cards.scryfall.io/normal/front/c/a/ca814c7c-9908-4727-b556-3f85bfd653ca.jpg?1789599896",
+    "art": "https://cards.scryfall.io/art_crop/front/c/a/ca814c7c-9908-4727-b556-3f85bfd653ca.jpg?1789599896"
+   }
+  },
+  "Command Tower": {
+   "name": "Command Tower",
+   "id": "1ac6cb62-45da-4e9a-84c6-09e6eacf0664",
+   "set": "frc",
+   "cn": "22",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "G",
+    "R",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/1/a/1ac6cb62-45da-4e9a-84c6-09e6eacf0664.jpg?1789644465",
+    "normal": "https://cards.scryfall.io/normal/front/1/a/1ac6cb62-45da-4e9a-84c6-09e6eacf0664.jpg?1789644465",
+    "art": "https://cards.scryfall.io/art_crop/front/1/a/1ac6cb62-45da-4e9a-84c6-09e6eacf0664.jpg?1789644465"
+   }
+  },
+  "Counterspell": {
+   "name": "Counterspell",
+   "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+   "set": "dsc",
+   "cn": "114",
+   "mana_cost": "{U}{U}",
+   "cmc": 2.0,
+   "type_line": "Instant",
+   "oracle_text": "Counter target spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
+    "normal": "https://cards.scryfall.io/normal/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630",
+    "art": "https://cards.scryfall.io/art_crop/front/4/f/4f616706-ec97-4923-bb1e-11a69fbaa1f8.jpg?1783909630"
+   }
+  },
+  "Cyclonic Rift": {
+   "name": "Cyclonic Rift",
+   "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+   "set": "rvr",
+   "cn": "40",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Instant",
+   "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Overload"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339",
+    "normal": "https://cards.scryfall.io/normal/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339",
+    "art": "https://cards.scryfall.io/art_crop/front/d/f/dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe.jpg?1783913339"
+   }
+  },
+  "Darksteel Mutation": {
+   "name": "Darksteel Mutation",
+   "id": "6e776a1e-266d-4b30-83da-be4721a55ed2",
+   "set": "soc",
+   "cn": "142",
+   "mana_cost": "{1}{W}",
+   "cmc": 2.0,
+   "type_line": "Enchantment — Aura",
+   "oracle_text": "Enchant creature\nEnchanted creature is an Insect artifact creature with base power and toughness 0/1 and has indestructible, and it loses all other abilities, card types, and creature types.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Enchant"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/e/6e776a1e-266d-4b30-83da-be4721a55ed2.jpg?1783903810",
+    "normal": "https://cards.scryfall.io/normal/front/6/e/6e776a1e-266d-4b30-83da-be4721a55ed2.jpg?1783903810",
+    "art": "https://cards.scryfall.io/art_crop/front/6/e/6e776a1e-266d-4b30-83da-be4721a55ed2.jpg?1783903810"
+   }
+  },
+  "Demonic Tutor": {
+   "name": "Demonic Tutor",
+   "id": "a24b4cb6-cebb-428b-8654-74347a6a8d63",
+   "set": "cmm",
+   "cn": "150",
+   "mana_cost": "{1}{B}",
+   "cmc": 2.0,
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for a card, put that card into your hand, then shuffle.",
+   "colors": [
+    "B"
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
+    "normal": "https://cards.scryfall.io/normal/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679",
+    "art": "https://cards.scryfall.io/art_crop/front/a/2/a24b4cb6-cebb-428b-8654-74347a6a8d63.jpg?1783915679"
+   }
+  },
+  "Deserted Beach": {
+   "name": "Deserted Beach",
+   "id": "56dae4c4-3e71-4a32-979b-4e26d9c9e96c",
+   "set": "fra",
+   "cn": "176",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you control two or more other lands.\n{T}: Add {W} or {U}.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/5/6/56dae4c4-3e71-4a32-979b-4e26d9c9e96c.jpg?1788878239",
+    "normal": "https://cards.scryfall.io/normal/front/5/6/56dae4c4-3e71-4a32-979b-4e26d9c9e96c.jpg?1788878239",
+    "art": "https://cards.scryfall.io/art_crop/front/5/6/56dae4c4-3e71-4a32-979b-4e26d9c9e96c.jpg?1788878239"
+   }
+  },
+  "Dimir Signet": {
+   "name": "Dimir Signet",
+   "id": "0862060d-3198-4eeb-af8c-efeb27f42a99",
+   "set": "frc",
+   "cn": "56",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{1}, {T}: Add {U}{B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "U"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/0/8/0862060d-3198-4eeb-af8c-efeb27f42a99.jpg?1789599833",
+    "normal": "https://cards.scryfall.io/normal/front/0/8/0862060d-3198-4eeb-af8c-efeb27f42a99.jpg?1789599833",
+    "art": "https://cards.scryfall.io/art_crop/front/0/8/0862060d-3198-4eeb-af8c-efeb27f42a99.jpg?1789599833"
+   }
+  },
+  "Distant Melody": {
+   "name": "Distant Melody",
+   "id": "f1d7e8c9-0936-47eb-8996-309e7a7edcad",
+   "set": "ecc",
+   "cn": "45",
+   "mana_cost": "{3}{U}",
+   "cmc": 4.0,
+   "type_line": "Sorcery",
+   "oracle_text": "Choose a creature type. Draw a card for each permanent you control of that type.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/1/f1d7e8c9-0936-47eb-8996-309e7a7edcad.jpg?1783911526",
+    "normal": "https://cards.scryfall.io/normal/front/f/1/f1d7e8c9-0936-47eb-8996-309e7a7edcad.jpg?1783911526",
+    "art": "https://cards.scryfall.io/art_crop/front/f/1/f1d7e8c9-0936-47eb-8996-309e7a7edcad.jpg?1783911526"
+   }
+  },
+  "Dovin's Veto": {
+   "name": "Dovin's Veto",
+   "id": "5d6b5054-2224-4f68-9d82-3ed17c5dacc4",
+   "set": "war",
+   "cn": "193",
+   "mana_cost": "{W}{U}",
+   "cmc": 2.0,
+   "type_line": "Instant",
+   "oracle_text": "This spell can't be countered.\nCounter target noncreature spell.",
+   "colors": [
+    "U",
+    "W"
+   ],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/5/d/5d6b5054-2224-4f68-9d82-3ed17c5dacc4.jpg?1783933400",
+    "normal": "https://cards.scryfall.io/normal/front/5/d/5d6b5054-2224-4f68-9d82-3ed17c5dacc4.jpg?1783933400",
+    "art": "https://cards.scryfall.io/art_crop/front/5/d/5d6b5054-2224-4f68-9d82-3ed17c5dacc4.jpg?1783933400"
+   }
+  },
+  "Drowned Catacomb": {
+   "name": "Drowned Catacomb",
+   "id": "4acb0f92-74be-40e8-b70e-61c4aaaeb47b",
+   "set": "frc",
+   "cn": "69",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you control an Island or a Swamp.\n{T}: Add {U} or {B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "U"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/a/4acb0f92-74be-40e8-b70e-61c4aaaeb47b.jpg?1789599912",
+    "normal": "https://cards.scryfall.io/normal/front/4/a/4acb0f92-74be-40e8-b70e-61c4aaaeb47b.jpg?1789599912",
+    "art": "https://cards.scryfall.io/art_crop/front/4/a/4acb0f92-74be-40e8-b70e-61c4aaaeb47b.jpg?1789599912"
+   }
+  },
+  "Enduring Curiosity": {
+   "name": "Enduring Curiosity",
+   "id": "8616629e-08f9-41ad-bfec-f86c8096f1cb",
+   "set": "dsk",
+   "cn": "51",
+   "mana_cost": "{2}{U}{U}",
+   "cmc": 4.0,
+   "type_line": "Enchantment Creature — Cat Glimmer",
+   "oracle_text": "Flash\nWhenever a creature you control deals combat damage to a player, draw a card.\nWhen Enduring Curiosity dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.)",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/8/6/8616629e-08f9-41ad-bfec-f86c8096f1cb.jpg?1783909497",
+    "normal": "https://cards.scryfall.io/normal/front/8/6/8616629e-08f9-41ad-bfec-f86c8096f1cb.jpg?1783909497",
+    "art": "https://cards.scryfall.io/art_crop/front/8/6/8616629e-08f9-41ad-bfec-f86c8096f1cb.jpg?1783909497"
+   },
+   "power": "4",
+   "toughness": "3"
+  },
+  "Esper Sentinel": {
+   "name": "Esper Sentinel",
+   "id": "f3537373-ef54-4578-9d05-6216420ee349",
+   "set": "mh2",
+   "cn": "12",
+   "mana_cost": "{W}",
+   "cmc": 1.0,
+   "type_line": "Artifact Creature — Human Soldier",
+   "oracle_text": "Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893",
+    "normal": "https://cards.scryfall.io/normal/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893",
+    "art": "https://cards.scryfall.io/art_crop/front/f/3/f3537373-ef54-4578-9d05-6216420ee349.jpg?1783926893"
+   },
+   "power": "1",
+   "toughness": "1"
+  },
+  "Etchings of the Chosen": {
+   "name": "Etchings of the Chosen",
+   "id": "496e4759-9d6b-42fa-833c-1fff2c9d03f2",
+   "set": "lcc",
+   "cn": "269",
+   "mana_cost": "{1}{W}{B}",
+   "cmc": 3.0,
+   "type_line": "Enchantment",
+   "oracle_text": "As this enchantment enters, choose a creature type.\nCreatures you control of the chosen type get +1/+1.\n{1}, Sacrifice a creature of the chosen type: Target creature you control gains indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy it.)",
+   "colors": [
+    "B",
+    "W"
+   ],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/9/496e4759-9d6b-42fa-833c-1fff2c9d03f2.jpg?1783913851",
+    "normal": "https://cards.scryfall.io/normal/front/4/9/496e4759-9d6b-42fa-833c-1fff2c9d03f2.jpg?1783913851",
+    "art": "https://cards.scryfall.io/art_crop/front/4/9/496e4759-9d6b-42fa-833c-1fff2c9d03f2.jpg?1783913851"
+   }
+  },
+  "Etherium Sculptor": {
+   "name": "Etherium Sculptor",
+   "id": "b0556f20-1ea8-4ab5-9a09-dec9959f017b",
+   "set": "eoc",
+   "cn": "72",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Artifact Creature — Vedalken Artificer",
+   "oracle_text": "Artifact spells you cast cost {1} less to cast.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/0/b0556f20-1ea8-4ab5-9a09-dec9959f017b.jpg?1783906043",
+    "normal": "https://cards.scryfall.io/normal/front/b/0/b0556f20-1ea8-4ab5-9a09-dec9959f017b.jpg?1783906043",
+    "art": "https://cards.scryfall.io/art_crop/front/b/0/b0556f20-1ea8-4ab5-9a09-dec9959f017b.jpg?1783906043"
+   },
+   "power": "1",
+   "toughness": "2"
+  },
+  "Exotic Orchard": {
+   "name": "Exotic Orchard",
+   "id": "cc14b1ee-5def-42df-8ef6-0d91dba39e3a",
+   "set": "frc",
+   "cn": "70",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "G",
+    "R",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/c/c/cc14b1ee-5def-42df-8ef6-0d91dba39e3a.jpg?1789599911",
+    "normal": "https://cards.scryfall.io/normal/front/c/c/cc14b1ee-5def-42df-8ef6-0d91dba39e3a.jpg?1789599911",
+    "art": "https://cards.scryfall.io/art_crop/front/c/c/cc14b1ee-5def-42df-8ef6-0d91dba39e3a.jpg?1789599911"
+   }
+  },
+  "Faerie Mastermind": {
+   "name": "Faerie Mastermind",
+   "id": "bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f",
+   "set": "soc",
+   "cn": "114",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Creature — Faerie Rogue",
+   "oracle_text": "Flash\nFlying\nWhenever an opponent draws their second card each turn, you draw a card.\n{3}{U}: Each player draws a card.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820",
+    "normal": "https://cards.scryfall.io/normal/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820",
+    "art": "https://cards.scryfall.io/art_crop/front/b/c/bc9a7599-3c7d-4b83-bff3-e3d1f20f1b0f.jpg?1783903820"
+   },
+   "power": "2",
+   "toughness": "1"
+  },
+  "Favorable Winds": {
+   "name": "Favorable Winds",
+   "id": "1de89026-13a6-4ae3-9059-460bdd657285",
+   "set": "gnt",
+   "cn": "21",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Creatures you control with flying get +1/+1.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/1/d/1de89026-13a6-4ae3-9059-460bdd657285.jpg?1783933985",
+    "normal": "https://cards.scryfall.io/normal/front/1/d/1de89026-13a6-4ae3-9059-460bdd657285.jpg?1783933985",
+    "art": "https://cards.scryfall.io/art_crop/front/1/d/1de89026-13a6-4ae3-9059-460bdd657285.jpg?1783933985"
+   }
+  },
+  "Fellwar Stone": {
+   "name": "Fellwar Stone",
+   "id": "bc99f300-29c0-44e7-9560-7bbd1dda7556",
+   "set": "frc",
+   "cn": "57",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "G",
+    "R",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/c/bc99f300-29c0-44e7-9560-7bbd1dda7556.jpg?1789599840",
+    "normal": "https://cards.scryfall.io/normal/front/b/c/bc99f300-29c0-44e7-9560-7bbd1dda7556.jpg?1789599840",
+    "art": "https://cards.scryfall.io/art_crop/front/b/c/bc99f300-29c0-44e7-9560-7bbd1dda7556.jpg?1789599840"
+   }
+  },
+  "Fierce Guardianship": {
+   "name": "Fierce Guardianship",
+   "id": "f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc",
+   "set": "cmm",
+   "cn": "94",
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "normal": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "art": "https://cards.scryfall.io/art_crop/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698"
+   }
+  },
+  "Flooded Strand": {
+   "name": "Flooded Strand",
+   "id": "8f85e12c-196b-4459-b81f-0c9c854e9f57",
+   "set": "mh3",
+   "cn": "220",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/8/f/8f85e12c-196b-4459-b81f-0c9c854e9f57.jpg?1783911240",
+    "normal": "https://cards.scryfall.io/normal/front/8/f/8f85e12c-196b-4459-b81f-0c9c854e9f57.jpg?1783911240",
+    "art": "https://cards.scryfall.io/art_crop/front/8/f/8f85e12c-196b-4459-b81f-0c9c854e9f57.jpg?1783911240"
+   }
+  },
+  "Flowering of the White Tree": {
+   "name": "Flowering of the White Tree",
+   "id": "2203b2cd-48e5-471a-85fe-dc81012e5d61",
+   "set": "ltr",
+   "cn": "15",
+   "mana_cost": "{W}{W}",
+   "cmc": 2.0,
+   "type_line": "Legendary Enchantment",
+   "oracle_text": "Legendary creatures you control get +2/+1 and have ward {1}.\nNonlegendary creatures you control get +1/+1.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/2/2/2203b2cd-48e5-471a-85fe-dc81012e5d61.jpg?1783916332",
+    "normal": "https://cards.scryfall.io/normal/front/2/2/2203b2cd-48e5-471a-85fe-dc81012e5d61.jpg?1783916332",
+    "art": "https://cards.scryfall.io/art_crop/front/2/2/2203b2cd-48e5-471a-85fe-dc81012e5d61.jpg?1783916332"
+   }
+  },
+  "Ghostly Prison": {
+   "name": "Ghostly Prison",
+   "id": "e1f723a8-0be9-4270-b451-a52d6b2fda4e",
+   "set": "soc",
+   "cn": "146",
+   "mana_cost": "{2}{W}",
+   "cmc": 3.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/e/1/e1f723a8-0be9-4270-b451-a52d6b2fda4e.jpg?1783903809",
+    "normal": "https://cards.scryfall.io/normal/front/e/1/e1f723a8-0be9-4270-b451-a52d6b2fda4e.jpg?1783903809",
+    "art": "https://cards.scryfall.io/art_crop/front/e/1/e1f723a8-0be9-4270-b451-a52d6b2fda4e.jpg?1783903809"
+   }
+  },
+  "Glacial Fortress": {
+   "name": "Glacial Fortress",
+   "id": "3c726a60-8de7-4d5e-8ad5-8405e6ac36b5",
+   "set": "frc",
+   "cn": "73",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/3/c/3c726a60-8de7-4d5e-8ad5-8405e6ac36b5.jpg?1789599901",
+    "normal": "https://cards.scryfall.io/normal/front/3/c/3c726a60-8de7-4d5e-8ad5-8405e6ac36b5.jpg?1789599901",
+    "art": "https://cards.scryfall.io/art_crop/front/3/c/3c726a60-8de7-4d5e-8ad5-8405e6ac36b5.jpg?1789599901"
+   }
+  },
+  "Godless Shrine": {
+   "name": "Godless Shrine",
+   "id": "8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6",
+   "set": "trk",
+   "cn": "285",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land — Plains Swamp",
+   "oracle_text": "({T}: Add {W} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg?1784036826",
+    "normal": "https://cards.scryfall.io/normal/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg?1784036826",
+    "art": "https://cards.scryfall.io/art_crop/front/8/f/8fbd1ae0-3d4c-492a-a1ea-85a95fa3d7b6.jpg?1784036826"
+   }
+  },
+  "Hall of Heliod's Generosity": {
+   "name": "Hall of Heliod's Generosity",
+   "id": "f08dfd99-59fa-4a6c-bd69-c647f639de4d",
+   "set": "dsc",
+   "cn": "283",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Legendary Land",
+   "oracle_text": "{T}: Add {C}.\n{1}{W}, {T}: Put target enchantment card from your graveyard on top of your library.",
+   "colors": [],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "C"
+   ],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/0/f08dfd99-59fa-4a6c-bd69-c647f639de4d.jpg?1783909573",
+    "normal": "https://cards.scryfall.io/normal/front/f/0/f08dfd99-59fa-4a6c-bd69-c647f639de4d.jpg?1783909573",
+    "art": "https://cards.scryfall.io/art_crop/front/f/0/f08dfd99-59fa-4a6c-bd69-c647f639de4d.jpg?1783909573"
+   }
+  },
+  "Hallowed Fountain": {
+   "name": "Hallowed Fountain",
+   "id": "b7285986-7e08-4969-86ef-452dc5bfdd9f",
+   "set": "trk",
+   "cn": "286",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land — Plains Island",
+   "oracle_text": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
+    "normal": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
+    "art": "https://cards.scryfall.io/art_crop/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830"
+   }
+  },
+  "High Fae Trickster": {
+   "name": "High Fae Trickster",
+   "id": "7f1b93ea-1ec1-4010-9343-765742f5088b",
+   "set": "fdn",
+   "cn": "40",
+   "mana_cost": "{3}{U}",
+   "cmc": 4.0,
+   "type_line": "Creature — Faerie Wizard",
+   "oracle_text": "Flash (You may cast this spell any time you could cast an instant.)\nFlying\nYou may cast spells as though they had flash.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/7/f/7f1b93ea-1ec1-4010-9343-765742f5088b.jpg?1783909118",
+    "normal": "https://cards.scryfall.io/normal/front/7/f/7f1b93ea-1ec1-4010-9343-765742f5088b.jpg?1783909118",
+    "art": "https://cards.scryfall.io/art_crop/front/7/f/7f1b93ea-1ec1-4010-9343-765742f5088b.jpg?1783909118"
+   },
+   "power": "4",
+   "toughness": "2"
+  },
+  "Idyllic Tutor": {
+   "name": "Idyllic Tutor",
+   "id": "f06edd53-f3ac-44b0-a087-5670ba8f0fa5",
+   "set": "thb",
+   "cn": "24",
+   "mana_cost": "{2}{W}",
+   "cmc": 3.0,
+   "type_line": "Sorcery",
+   "oracle_text": "Search your library for an enchantment card, reveal it, put it into your hand, then shuffle.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/0/f06edd53-f3ac-44b0-a087-5670ba8f0fa5.jpg?1783931595",
+    "normal": "https://cards.scryfall.io/normal/front/f/0/f06edd53-f3ac-44b0-a087-5670ba8f0fa5.jpg?1783931595",
+    "art": "https://cards.scryfall.io/art_crop/front/f/0/f06edd53-f3ac-44b0-a087-5670ba8f0fa5.jpg?1783931595"
+   }
+  },
+  "Intangible Virtue": {
+   "name": "Intangible Virtue",
+   "id": "716d82a1-fb5d-4607-b1fa-e8e9edd4dd77",
+   "set": "inr",
+   "cn": "29",
+   "mana_cost": "{1}{W}",
+   "cmc": 2.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Creature tokens you control get +1/+1 and have vigilance.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/7/1/716d82a1-fb5d-4607-b1fa-e8e9edd4dd77.jpg?1783908178",
+    "normal": "https://cards.scryfall.io/normal/front/7/1/716d82a1-fb5d-4607-b1fa-e8e9edd4dd77.jpg?1783908178",
+    "art": "https://cards.scryfall.io/art_crop/front/7/1/716d82a1-fb5d-4607-b1fa-e8e9edd4dd77.jpg?1783908178"
+   }
+  },
+  "Island": {
+   "name": "Island",
+   "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee",
+   "set": "mdd",
+   "cn": "294",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Basic Land — Island",
+   "oracle_text": "({T}: Add {U}.)",
+   "colors": [],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
+    "normal": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424",
+    "art": "https://cards.scryfall.io/art_crop/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424"
+   }
+  },
+  "Isolated Chapel": {
+   "name": "Isolated Chapel",
+   "id": "b3169b9a-f5e3-402e-883a-08274d0c7b12",
+   "set": "frc",
+   "cn": "74",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you control a Plains or a Swamp.\n{T}: Add {W} or {B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/3/b3169b9a-f5e3-402e-883a-08274d0c7b12.jpg?1789599905",
+    "normal": "https://cards.scryfall.io/normal/front/b/3/b3169b9a-f5e3-402e-883a-08274d0c7b12.jpg?1789599905",
+    "art": "https://cards.scryfall.io/art_crop/front/b/3/b3169b9a-f5e3-402e-883a-08274d0c7b12.jpg?1789599905"
+   }
+  },
+  "Kindred Discovery": {
+   "name": "Kindred Discovery",
+   "id": "19bdedb2-768b-4adf-8193-917a10c8f729",
+   "set": "msc",
+   "cn": "150",
+   "mana_cost": "{3}{U}{U}",
+   "cmc": 5.0,
+   "type_line": "Enchantment",
+   "oracle_text": "As this enchantment enters, choose a creature type.\nWhenever a creature you control of the chosen type enters or attacks, draw a card.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/1/9/19bdedb2-768b-4adf-8193-917a10c8f729.jpg?1783903239",
+    "normal": "https://cards.scryfall.io/normal/front/1/9/19bdedb2-768b-4adf-8193-917a10c8f729.jpg?1783903239",
+    "art": "https://cards.scryfall.io/art_crop/front/1/9/19bdedb2-768b-4adf-8193-917a10c8f729.jpg?1783903239"
+   }
+  },
+  "Kindred Dominance": {
+   "name": "Kindred Dominance",
+   "id": "f6cd7c08-f5d4-4bdc-a254-809d900b0fc3",
+   "set": "msc",
+   "cn": "156",
+   "mana_cost": "{5}{B}{B}",
+   "cmc": 7.0,
+   "type_line": "Sorcery",
+   "oracle_text": "Choose a creature type. Destroy all creatures that aren't of the chosen type.",
+   "colors": [
+    "B"
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/6/f6cd7c08-f5d4-4bdc-a254-809d900b0fc3.jpg?1783903243",
+    "normal": "https://cards.scryfall.io/normal/front/f/6/f6cd7c08-f5d4-4bdc-a254-809d900b0fc3.jpg?1783903243",
+    "art": "https://cards.scryfall.io/art_crop/front/f/6/f6cd7c08-f5d4-4bdc-a254-809d900b0fc3.jpg?1783903243"
+   }
+  },
+  "Lightning Greaves": {
+   "name": "Lightning Greaves",
+   "id": "08005be9-fbf4-43e6-a742-b1fb8196c4a5",
+   "set": "soc",
+   "cn": "350",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has haste and shroud. (It can't be the target of spells or abilities.)\nEquip {0}",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg?1783903738",
+    "normal": "https://cards.scryfall.io/normal/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg?1783903738",
+    "art": "https://cards.scryfall.io/art_crop/front/0/8/08005be9-fbf4-43e6-a742-b1fb8196c4a5.jpg?1783903738"
+   }
+  },
+  "Marsh Flats": {
+   "name": "Marsh Flats",
+   "id": "9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42",
+   "set": "mh2",
+   "cn": "248",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/d/9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42.jpg?1783926796",
+    "normal": "https://cards.scryfall.io/normal/front/9/d/9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42.jpg?1783926796",
+    "art": "https://cards.scryfall.io/art_crop/front/9/d/9db3ba6d-eb7f-4f5b-9a3b-c6239c3baa42.jpg?1783926796"
+   }
+  },
+  "Morphic Pool": {
+   "name": "Morphic Pool",
+   "id": "48e40927-dd87-42ed-b805-0ae8ba81f5fb",
+   "set": "clb",
+   "cn": "357",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {U} or {B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "U"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/8/48e40927-dd87-42ed-b805-0ae8ba81f5fb.jpg?1783922655",
+    "normal": "https://cards.scryfall.io/normal/front/4/8/48e40927-dd87-42ed-b805-0ae8ba81f5fb.jpg?1783922655",
+    "art": "https://cards.scryfall.io/art_crop/front/4/8/48e40927-dd87-42ed-b805-0ae8ba81f5fb.jpg?1783922655"
+   }
+  },
+  "Mystic Remora": {
+   "name": "Mystic Remora",
+   "id": "40140991-cffa-4b52-9a25-37e9a8aa9ddd",
+   "set": "dmr",
+   "cn": "59",
+   "mana_cost": "{U}",
+   "cmc": 1.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Cumulative upkeep"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
+    "normal": "https://cards.scryfall.io/normal/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491",
+    "art": "https://cards.scryfall.io/art_crop/front/4/0/40140991-cffa-4b52-9a25-37e9a8aa9ddd.jpg?1783918491"
+   }
+  },
+  "Obyra, Dreaming Duelist": {
+   "name": "Obyra, Dreaming Duelist",
+   "id": "63ce03ee-279b-4955-98e3-9ce1990f8b7b",
+   "set": "woe",
+   "cn": "210",
+   "mana_cost": "{U}{B}",
+   "cmc": 2.0,
+   "type_line": "Legendary Creature — Faerie Warrior",
+   "oracle_text": "Flash\nFlying\nWhenever another Faerie you control enters, each opponent loses 1 life.",
+   "colors": [
+    "B",
+    "U"
+   ],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+    "normal": "https://cards.scryfall.io/normal/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071",
+    "art": "https://cards.scryfall.io/art_crop/front/6/3/63ce03ee-279b-4955-98e3-9ce1990f8b7b.jpg?1783915071"
+   },
+   "power": "2",
+   "toughness": "2"
+  },
+  "Ornithopter of Paradise": {
+   "name": "Ornithopter of Paradise",
+   "id": "35e7c881-23a9-4703-b29f-a9e7a600e9e4",
+   "set": "j25",
+   "cn": "153",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact Creature — Thopter",
+   "oracle_text": "Flying\n{T}: Add one mana of any color.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [
+    "Flying"
+   ],
+   "produced_mana": [
+    "B",
+    "G",
+    "R",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/3/5/35e7c881-23a9-4703-b29f-a9e7a600e9e4.jpg?1783908822",
+    "normal": "https://cards.scryfall.io/normal/front/3/5/35e7c881-23a9-4703-b29f-a9e7a600e9e4.jpg?1783908822",
+    "art": "https://cards.scryfall.io/art_crop/front/3/5/35e7c881-23a9-4703-b29f-a9e7a600e9e4.jpg?1783908822"
+   },
+   "power": "0",
+   "toughness": "2"
+  },
+  "Orzhov Signet": {
+   "name": "Orzhov Signet",
+   "id": "90894726-1940-4291-a05c-b85cefbfa344",
+   "set": "tdc",
+   "cn": "323",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{1}, {T}: Add {W}{B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/0/90894726-1940-4291-a05c-b85cefbfa344.jpg?1783907008",
+    "normal": "https://cards.scryfall.io/normal/front/9/0/90894726-1940-4291-a05c-b85cefbfa344.jpg?1783907008",
+    "art": "https://cards.scryfall.io/art_crop/front/9/0/90894726-1940-4291-a05c-b85cefbfa344.jpg?1783907008"
+   }
+  },
+  "Path to Exile": {
+   "name": "Path to Exile",
+   "id": "22e08a78-55b7-46b0-bd1a-a51548fc1861",
+   "set": "frc",
+   "cn": "30",
+   "mana_cost": "{W}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/2/2/22e08a78-55b7-46b0-bd1a-a51548fc1861.jpg?1789599789",
+    "normal": "https://cards.scryfall.io/normal/front/2/2/22e08a78-55b7-46b0-bd1a-a51548fc1861.jpg?1789599789",
+    "art": "https://cards.scryfall.io/art_crop/front/2/2/22e08a78-55b7-46b0-bd1a-a51548fc1861.jpg?1789599789"
+   }
+  },
+  "Phyrexian Arena": {
+   "name": "Phyrexian Arena",
+   "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48",
+   "set": "fdn",
+   "cn": "180",
+   "mana_cost": "{1}{B}{B}",
+   "cmc": 3.0,
+   "type_line": "Enchantment",
+   "oracle_text": "At the beginning of your upkeep, you draw a card and lose 1 life.",
+   "colors": [
+    "B"
+   ],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/0/7/0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48.jpg?1783909072",
+    "normal": "https://cards.scryfall.io/normal/front/0/7/0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48.jpg?1783909072",
+    "art": "https://cards.scryfall.io/art_crop/front/0/7/0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48.jpg?1783909072"
+   }
+  },
+  "Plains": {
+   "name": "Plains",
+   "id": "09ac862f-0a51-44dd-b86f-9412b8218b13",
+   "set": "mdd",
+   "cn": "292",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Basic Land — Plains",
+   "oracle_text": "({T}: Add {W}.)",
+   "colors": [],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/0/9/09ac862f-0a51-44dd-b86f-9412b8218b13.jpg?1791578423",
+    "normal": "https://cards.scryfall.io/normal/front/0/9/09ac862f-0a51-44dd-b86f-9412b8218b13.jpg?1791578423",
+    "art": "https://cards.scryfall.io/art_crop/front/0/9/09ac862f-0a51-44dd-b86f-9412b8218b13.jpg?1791578423"
+   }
+  },
+  "Polluted Delta": {
+   "name": "Polluted Delta",
+   "id": "6e288374-2b71-4ace-b1d2-a19fee6cb4af",
+   "set": "mh3",
+   "cn": "224",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1783911240",
+    "normal": "https://cards.scryfall.io/normal/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1783911240",
+    "art": "https://cards.scryfall.io/art_crop/front/6/e/6e288374-2b71-4ace-b1d2-a19fee6cb4af.jpg?1783911240"
+   }
+  },
+  "Prairie Stream": {
+   "name": "Prairie Stream",
+   "id": "a93c2e0b-3fca-476e-ae5b-a331ccacae19",
+   "set": "frc",
+   "cn": "79",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land — Plains Island",
+   "oracle_text": "({T}: Add {W} or {U}.)\nThis land enters tapped unless you control two or more basic lands.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/9/a93c2e0b-3fca-476e-ae5b-a331ccacae19.jpg?1789599913",
+    "normal": "https://cards.scryfall.io/normal/front/a/9/a93c2e0b-3fca-476e-ae5b-a331ccacae19.jpg?1789599913",
+    "art": "https://cards.scryfall.io/art_crop/front/a/9/a93c2e0b-3fca-476e-ae5b-a331ccacae19.jpg?1789599913"
+   }
+  },
+  "Propaganda": {
+   "name": "Propaganda",
+   "id": "e175bba4-c131-48f4-8e31-16ec07a12e59",
+   "set": "otc",
+   "cn": "108",
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking you.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/e/1/e175bba4-c131-48f4-8e31-16ec07a12e59.jpg?1783911938",
+    "normal": "https://cards.scryfall.io/normal/front/e/1/e175bba4-c131-48f4-8e31-16ec07a12e59.jpg?1783911938",
+    "art": "https://cards.scryfall.io/art_crop/front/e/1/e175bba4-c131-48f4-8e31-16ec07a12e59.jpg?1783911938"
+   }
+  },
+  "Raffine's Tower": {
+   "name": "Raffine's Tower",
+   "id": "a2c56479-4bee-4edb-80d7-4af010b7c793",
+   "set": "snc",
+   "cn": "254",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land — Plains Island Swamp",
+   "oracle_text": "({T}: Add {W}, {U}, or {B}.)\nThis land enters tapped.\nCycling {3} ({3}, Discard this card: Draw a card.)",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U",
+    "W"
+   ],
+   "keywords": [
+    "Cycling"
+   ],
+   "produced_mana": [
+    "B",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/2/a2c56479-4bee-4edb-80d7-4af010b7c793.jpg?1783923055",
+    "normal": "https://cards.scryfall.io/normal/front/a/2/a2c56479-4bee-4edb-80d7-4af010b7c793.jpg?1783923055",
+    "art": "https://cards.scryfall.io/art_crop/front/a/2/a2c56479-4bee-4edb-80d7-4af010b7c793.jpg?1783923055"
+   }
+  },
+  "Reconnaissance Mission": {
+   "name": "Reconnaissance Mission",
+   "id": "9fdd83d4-b473-498f-b45e-174f025e1259",
+   "set": "msc",
+   "cn": "153",
+   "mana_cost": "{2}{U}{U}",
+   "cmc": 4.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever a creature you control deals combat damage to a player, you may draw a card.\nCycling {2} ({2}, Discard this card: Draw a card.)",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Cycling"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/f/9fdd83d4-b473-498f-b45e-174f025e1259.jpg?1783903238",
+    "normal": "https://cards.scryfall.io/normal/front/9/f/9fdd83d4-b473-498f-b45e-174f025e1259.jpg?1783903238",
+    "art": "https://cards.scryfall.io/art_crop/front/9/f/9fdd83d4-b473-498f-b45e-174f025e1259.jpg?1783903238"
+   }
+  },
+  "Reliquary Tower": {
+   "name": "Reliquary Tower",
+   "id": "e2a27742-08c1-4153-af7f-25a7a98f585e",
+   "set": "soc",
+   "cn": "398",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "C"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/e/2/e2a27742-08c1-4153-af7f-25a7a98f585e.jpg?1783903721",
+    "normal": "https://cards.scryfall.io/normal/front/e/2/e2a27742-08c1-4153-af7f-25a7a98f585e.jpg?1783903721",
+    "art": "https://cards.scryfall.io/art_crop/front/e/2/e2a27742-08c1-4153-af7f-25a7a98f585e.jpg?1783903721"
+   }
+  },
+  "Rhystic Study": {
+   "name": "Rhystic Study",
+   "id": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
+   "set": "j22",
+   "cn": "114",
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146",
+    "normal": "https://cards.scryfall.io/normal/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146",
+    "art": "https://cards.scryfall.io/art_crop/front/9/f/9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b.jpg?1783919146"
+   }
+  },
+  "Roaming Throne": {
+   "name": "Roaming Throne",
+   "id": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
+   "set": "lci",
+   "cn": "258",
+   "mana_cost": "{4}",
+   "cmc": 4.0,
+   "type_line": "Artifact Creature — Golem",
+   "oracle_text": "Ward {2}\nAs this creature enters, choose a creature type.\nThis creature is the chosen type in addition to its other types.\nIf a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [
+    "Ward"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+    "normal": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+    "art": "https://cards.scryfall.io/art_crop/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723"
+   },
+   "power": "4",
+   "toughness": "4"
+  },
+  "Scion of Oona": {
+   "name": "Scion of Oona",
+   "id": "a29f95fe-2efa-4788-84d8-2bd88d8650b4",
+   "set": "mma",
+   "cn": "63",
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Creature — Faerie Soldier",
+   "oracle_text": "Flash\nFlying\nOther Faerie creatures you control get +1/+1.\nOther Faeries you control have shroud. (They can't be the targets of spells or abilities.)",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/a/2/a29f95fe-2efa-4788-84d8-2bd88d8650b4.jpg?1783939995",
+    "normal": "https://cards.scryfall.io/normal/front/a/2/a29f95fe-2efa-4788-84d8-2bd88d8650b4.jpg?1783939995",
+    "art": "https://cards.scryfall.io/art_crop/front/a/2/a29f95fe-2efa-4788-84d8-2bd88d8650b4.jpg?1783939995"
+   },
+   "power": "1",
+   "toughness": "1"
+  },
+  "Sea of Clouds": {
+   "name": "Sea of Clouds",
+   "id": "d4fb722f-40af-4bd1-b660-e8186b98f233",
+   "set": "clb",
+   "cn": "360",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {W} or {U}.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/d/4/d4fb722f-40af-4bd1-b660-e8186b98f233.jpg?1783922655",
+    "normal": "https://cards.scryfall.io/normal/front/d/4/d4fb722f-40af-4bd1-b660-e8186b98f233.jpg?1783922655",
+    "art": "https://cards.scryfall.io/art_crop/front/d/4/d4fb722f-40af-4bd1-b660-e8186b98f233.jpg?1783922655"
+   }
+  },
+  "Sensei's Divining Top": {
+   "name": "Sensei's Divining Top",
+   "id": "e5142b7a-e580-4737-a4aa-2590f6610ceb",
+   "set": "2x2",
+   "cn": "314",
+   "mana_cost": "{1}",
+   "cmc": 1.0,
+   "type_line": "Artifact",
+   "oracle_text": "{1}: Look at the top three cards of your library, then put them back in any order.\n{T}: Draw a card, then put this artifact on top of its owner's library.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/e/5/e5142b7a-e580-4737-a4aa-2590f6610ceb.jpg?1783921788",
+    "normal": "https://cards.scryfall.io/normal/front/e/5/e5142b7a-e580-4737-a4aa-2590f6610ceb.jpg?1783921788",
+    "art": "https://cards.scryfall.io/art_crop/front/e/5/e5142b7a-e580-4737-a4aa-2590f6610ceb.jpg?1783921788"
+   }
+  },
+  "Sephara, Sky's Blade": {
+   "name": "Sephara, Sky's Blade",
+   "id": "729ee848-6c27-4202-b2bc-605f45209468",
+   "set": "cmm",
+   "cn": "54",
+   "mana_cost": "{4}{W}{W}{W}",
+   "cmc": 7.0,
+   "type_line": "Legendary Creature — Angel",
+   "oracle_text": "You may pay {W} and tap four untapped creatures you control with flying rather than pay this spell's mana cost.\nFlying, lifelink\nOther creatures you control with flying have indestructible. (Damage and effects that say \"destroy\" don't destroy them.)",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Flying",
+    "Lifelink"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/7/2/729ee848-6c27-4202-b2bc-605f45209468.jpg?1783915714",
+    "normal": "https://cards.scryfall.io/normal/front/7/2/729ee848-6c27-4202-b2bc-605f45209468.jpg?1783915714",
+    "art": "https://cards.scryfall.io/art_crop/front/7/2/729ee848-6c27-4202-b2bc-605f45209468.jpg?1783915714"
+   },
+   "power": "7",
+   "toughness": "7"
+  },
+  "Skullclamp": {
+   "name": "Skullclamp",
+   "id": "1d8b007b-3169-4ee3-80c7-781fc096fc7a",
+   "set": "msc",
+   "cn": "210",
+   "mana_cost": "{1}",
+   "cmc": 1.0,
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/1/d/1d8b007b-3169-4ee3-80c7-781fc096fc7a.jpg?1783903215",
+    "normal": "https://cards.scryfall.io/normal/front/1/d/1d8b007b-3169-4ee3-80c7-781fc096fc7a.jpg?1783903215",
+    "art": "https://cards.scryfall.io/art_crop/front/1/d/1d8b007b-3169-4ee3-80c7-781fc096fc7a.jpg?1783903215"
+   }
+  },
+  "Smothering Tithe": {
+   "name": "Smothering Tithe",
+   "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
+   "set": "cmm",
+   "cn": "57",
+   "mana_cost": "{3}{W}",
+   "cmc": 4.0,
+   "type_line": "Enchantment",
+   "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [
+    "Treasure"
+   ],
+   "produced_mana": [
+    "B",
+    "G",
+    "R",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "normal": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
+    "art": "https://cards.scryfall.io/art_crop/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405"
+   }
+  },
+  "Sol Ring": {
+   "name": "Sol Ring",
+   "id": "8ee443cc-e17a-493b-9c93-1f9e141a30e4",
+   "set": "frc",
+   "cn": "21",
+   "mana_cost": "{1}",
+   "cmc": 1.0,
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}{C}.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "C"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/8/e/8ee443cc-e17a-493b-9c93-1f9e141a30e4.jpg?1789644446",
+    "normal": "https://cards.scryfall.io/normal/front/8/e/8ee443cc-e17a-493b-9c93-1f9e141a30e4.jpg?1789644446",
+    "art": "https://cards.scryfall.io/art_crop/front/8/e/8ee443cc-e17a-493b-9c93-1f9e141a30e4.jpg?1789644446"
+   }
+  },
+  "Brazen Borrower // Petty Theft": {
+   "name": "Brazen Borrower // Petty Theft",
+   "id": "25d309d6-9e56-441e-bd29-5c903d5221bf",
+   "set": "soc",
+   "cn": "190",
+   "mana_cost": "{1}{U}{U}",
+   "cmc": 3.0,
+   "type_line": "Creature — Faerie Rogue // Instant — Adventure",
+   "oracle_text": "Flash\nFlying\nThis creature can block only creatures with flying.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/2/5/25d309d6-9e56-441e-bd29-5c903d5221bf.jpg?1783903792",
+    "normal": "https://cards.scryfall.io/normal/front/2/5/25d309d6-9e56-441e-bd29-5c903d5221bf.jpg?1783903792",
+    "art": "https://cards.scryfall.io/art_crop/front/2/5/25d309d6-9e56-441e-bd29-5c903d5221bf.jpg?1783903792"
+   },
+   "power": "3",
+   "toughness": "1",
+   "back": {
+    "name": "Petty Theft",
+    "type_line": "Instant — Adventure",
+    "oracle_text": "Return target nonland permanent an opponent controls to its owner's hand.",
+    "mana_cost": "{1}{U}",
+    "power": null,
+    "toughness": null,
+    "img": {
+     "small": "",
+     "normal": "",
+     "art": ""
+    }
+   }
+  },
+  "Spell Stutter": {
+   "name": "Spell Stutter",
+   "id": "24447e36-a42f-40a9-ad44-e904b6f9b276",
+   "set": "woe",
+   "cn": "69",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Instant",
+   "oracle_text": "Counter target spell unless its controller pays {2} plus an additional {1} for each Faerie you control.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/2/4/24447e36-a42f-40a9-ad44-e904b6f9b276.jpg?1783915115",
+    "normal": "https://cards.scryfall.io/normal/front/2/4/24447e36-a42f-40a9-ad44-e904b6f9b276.jpg?1783915115",
+    "art": "https://cards.scryfall.io/art_crop/front/2/4/24447e36-a42f-40a9-ad44-e904b6f9b276.jpg?1783915115"
+   }
+  },
+  "Spellstutter Sprite": {
+   "name": "Spellstutter Sprite",
+   "id": "3899605d-2203-4ab6-9ff5-69490382eea4",
+   "set": "mma",
+   "cn": "65",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Creature — Faerie Wizard",
+   "oracle_text": "Flash\nFlying\nWhen this creature enters, counter target spell with mana value X or less, where X is the number of Faeries you control.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Flying",
+    "Flash"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/3/8/3899605d-2203-4ab6-9ff5-69490382eea4.jpg?1783939994",
+    "normal": "https://cards.scryfall.io/normal/front/3/8/3899605d-2203-4ab6-9ff5-69490382eea4.jpg?1783939994",
+    "art": "https://cards.scryfall.io/art_crop/front/3/8/3899605d-2203-4ab6-9ff5-69490382eea4.jpg?1783939994"
+   },
+   "power": "1",
+   "toughness": "1"
+  },
+  "Supreme Verdict": {
+   "name": "Supreme Verdict",
+   "id": "3892f1c5-937e-4ef4-b6f9-e0c0ded070d0",
+   "set": "clu",
+   "cn": "211",
+   "mana_cost": "{1}{W}{W}{U}",
+   "cmc": 4.0,
+   "type_line": "Sorcery",
+   "oracle_text": "This spell can't be countered.\nDestroy all creatures.",
+   "colors": [
+    "U",
+    "W"
+   ],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/3/8/3892f1c5-937e-4ef4-b6f9-e0c0ded070d0.jpg?1783912514",
+    "normal": "https://cards.scryfall.io/normal/front/3/8/3892f1c5-937e-4ef4-b6f9-e0c0ded070d0.jpg?1783912514",
+    "art": "https://cards.scryfall.io/art_crop/front/3/8/3892f1c5-937e-4ef4-b6f9-e0c0ded070d0.jpg?1783912514"
+   }
+  },
+  "Swamp": {
+   "name": "Swamp",
+   "id": "b233b117-9369-45c1-80c5-cc857386b6be",
+   "set": "mdd",
+   "cn": "296",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Basic Land — Swamp",
+   "oracle_text": "({T}: Add {B}.)",
+   "colors": [],
+   "color_identity": [
+    "B"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/b/2/b233b117-9369-45c1-80c5-cc857386b6be.jpg?1791578437",
+    "normal": "https://cards.scryfall.io/normal/front/b/2/b233b117-9369-45c1-80c5-cc857386b6be.jpg?1791578437",
+    "art": "https://cards.scryfall.io/art_crop/front/b/2/b233b117-9369-45c1-80c5-cc857386b6be.jpg?1791578437"
+   }
+  },
+  "Swan Song": {
+   "name": "Swan Song",
+   "id": "83d0b761-d694-4232-9f40-5bd8c82a05f1",
+   "set": "eoc",
+   "cn": "46",
+   "mana_cost": "{U}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/8/3/83d0b761-d694-4232-9f40-5bd8c82a05f1.jpg?1783906053",
+    "normal": "https://cards.scryfall.io/normal/front/8/3/83d0b761-d694-4232-9f40-5bd8c82a05f1.jpg?1783906053",
+    "art": "https://cards.scryfall.io/art_crop/front/8/3/83d0b761-d694-4232-9f40-5bd8c82a05f1.jpg?1783906053"
+   }
+  },
+  "Swiftfoot Boots": {
+   "name": "Swiftfoot Boots",
+   "id": "6675632d-d74a-4b1e-8539-ac678d5545a5",
+   "set": "msc",
+   "cn": "216",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact — Equipment",
+   "oracle_text": "Equipped creature has hexproof and haste. (It can't be the target of spells or abilities your opponents control. It can attack and {T} no matter when it came under your control.)\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [
+    "Equip"
+   ],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/6/6675632d-d74a-4b1e-8539-ac678d5545a5.jpg?1783903212",
+    "normal": "https://cards.scryfall.io/normal/front/6/6/6675632d-d74a-4b1e-8539-ac678d5545a5.jpg?1783903212",
+    "art": "https://cards.scryfall.io/art_crop/front/6/6/6675632d-d74a-4b1e-8539-ac678d5545a5.jpg?1783903212"
+   }
+  },
+  "Swords to Plowshares": {
+   "name": "Swords to Plowshares",
+   "id": "f7e12477-d59f-442b-a678-1be746d0b7be",
+   "set": "frc",
+   "cn": "37",
+   "mana_cost": "{W}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/f/7/f7e12477-d59f-442b-a678-1be746d0b7be.jpg?1789599810",
+    "normal": "https://cards.scryfall.io/normal/front/f/7/f7e12477-d59f-442b-a678-1be746d0b7be.jpg?1789599810",
+    "art": "https://cards.scryfall.io/art_crop/front/f/7/f7e12477-d59f-442b-a678-1be746d0b7be.jpg?1789599810"
+   }
+  },
+  "Talion, the Kindly Lord": {
+   "name": "Talion, the Kindly Lord",
+   "id": "62a6b452-c796-45c6-b4d1-0ae3d675e38e",
+   "set": "woe",
+   "cn": "215",
+   "mana_cost": "{2}{U}{B}",
+   "cmc": 4.0,
+   "type_line": "Legendary Creature — Faerie Noble",
+   "oracle_text": "Flying\nAs Talion enters, choose a number between 1 and 10.\nWhenever an opponent casts a spell with mana value, power, or toughness equal to the chosen number, that player loses 2 life and you draw a card.",
+   "colors": [
+    "B",
+    "U"
+   ],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [
+    "Flying"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+    "normal": "https://cards.scryfall.io/normal/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070",
+    "art": "https://cards.scryfall.io/art_crop/front/6/2/62a6b452-c796-45c6-b4d1-0ae3d675e38e.jpg?1783915070"
+   },
+   "power": "3",
+   "toughness": "4"
+  },
+  "Talisman of Dominance": {
+   "name": "Talisman of Dominance",
+   "id": "78d5366f-eb6d-4ec1-880b-111872863766",
+   "set": "frc",
+   "cn": "62",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {U} or {B}. This artifact deals 1 damage to you.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "C",
+    "U"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/7/8/78d5366f-eb6d-4ec1-880b-111872863766.jpg?1789599840",
+    "normal": "https://cards.scryfall.io/normal/front/7/8/78d5366f-eb6d-4ec1-880b-111872863766.jpg?1789599840",
+    "art": "https://cards.scryfall.io/art_crop/front/7/8/78d5366f-eb6d-4ec1-880b-111872863766.jpg?1789599840"
+   }
+  },
+  "Talisman of Hierarchy": {
+   "name": "Talisman of Hierarchy",
+   "id": "0c959368-2f58-48de-b7a5-2bab408652b5",
+   "set": "soc",
+   "cn": "358",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {B}. This artifact deals 1 damage to you.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "C",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/0/c/0c959368-2f58-48de-b7a5-2bab408652b5.jpg?1783903737",
+    "normal": "https://cards.scryfall.io/normal/front/0/c/0c959368-2f58-48de-b7a5-2bab408652b5.jpg?1783903737",
+    "art": "https://cards.scryfall.io/art_crop/front/0/c/0c959368-2f58-48de-b7a5-2bab408652b5.jpg?1783903737"
+   }
+  },
+  "Talisman of Progress": {
+   "name": "Talisman of Progress",
+   "id": "454ed9c8-3ec1-4b65-bf3f-29a186742aed",
+   "set": "frc",
+   "cn": "64",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "{T}: Add {C}.\n{T}: Add {W} or {U}. This artifact deals 1 damage to you.",
+   "colors": [],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "C",
+    "U",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/5/454ed9c8-3ec1-4b65-bf3f-29a186742aed.jpg?1789599848",
+    "normal": "https://cards.scryfall.io/normal/front/4/5/454ed9c8-3ec1-4b65-bf3f-29a186742aed.jpg?1789599848",
+    "art": "https://cards.scryfall.io/art_crop/front/4/5/454ed9c8-3ec1-4b65-bf3f-29a186742aed.jpg?1789599848"
+   }
+  },
+  "Teferi's Protection": {
+   "name": "Teferi's Protection",
+   "id": "483fa1cb-1e35-44f2-a143-98c0f107f5ca",
+   "set": "2x2",
+   "cn": "32",
+   "mana_cost": "{2}{W}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)\nExile Teferi's Protection.",
+   "colors": [
+    "W"
+   ],
+   "color_identity": [
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg?1783921926",
+    "normal": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg?1783921926",
+    "art": "https://cards.scryfall.io/art_crop/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg?1783921926"
+   }
+  },
+  "Teferi, Time Raveler": {
+   "name": "Teferi, Time Raveler",
+   "id": "662fe50f-d75c-422c-8c6c-1f9b5c4ba21f",
+   "set": "rvr",
+   "cn": "232",
+   "mana_cost": "{1}{W}{U}",
+   "cmc": 3.0,
+   "type_line": "Legendary Planeswalker — Teferi",
+   "oracle_text": "Each opponent can cast spells only any time they could cast a sorcery.\n+1: Until your next turn, you may cast sorcery spells as though they had flash.\n−3: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card.",
+   "colors": [
+    "U",
+    "W"
+   ],
+   "color_identity": [
+    "U",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg?1783913271",
+    "normal": "https://cards.scryfall.io/normal/front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg?1783913271",
+    "art": "https://cards.scryfall.io/art_crop/front/6/6/662fe50f-d75c-422c-8c6c-1f9b5c4ba21f.jpg?1783913271"
+   },
+   "loyalty": "4"
+  },
+  "Tegwyll, Duke of Splendor": {
+   "name": "Tegwyll, Duke of Splendor",
+   "id": "03fab911-7bd4-45fa-ba07-cd0e51b0cd95",
+   "set": "woc",
+   "cn": "1",
+   "mana_cost": "{1}{U}{B}",
+   "cmc": 3.0,
+   "type_line": "Legendary Creature — Faerie Noble",
+   "oracle_text": "Flying, deathtouch\nOther Faeries you control get +1/+1.\nWhenever another Faerie you control dies, you draw a card and you lose 1 life.",
+   "colors": [
+    "B",
+    "U"
+   ],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [
+    "Deathtouch",
+    "Flying"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/0/3/03fab911-7bd4-45fa-ba07-cd0e51b0cd95.jpg?1783914991",
+    "normal": "https://cards.scryfall.io/normal/front/0/3/03fab911-7bd4-45fa-ba07-cd0e51b0cd95.jpg?1783914991",
+    "art": "https://cards.scryfall.io/art_crop/front/0/3/03fab911-7bd4-45fa-ba07-cd0e51b0cd95.jpg?1783914991"
+   },
+   "power": "2",
+   "toughness": "3"
+  },
+  "The Reality Chip": {
+   "name": "The Reality Chip",
+   "id": "d859de3a-0be1-4e66-b438-1c3d4ee756cd",
+   "set": "neo",
+   "cn": "74",
+   "mana_cost": "{1}{U}",
+   "cmc": 2.0,
+   "type_line": "Legendary Artifact Creature — Equipment Jellyfish",
+   "oracle_text": "You may look at the top card of your library any time.\nAs long as The Reality Chip is attached to a creature, you may play lands and cast spells from the top of your library.\nReconfigure {2}{U} ({2}{U}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [
+    "Reconfigure"
+   ],
+   "produced_mana": [],
+   "legendary": true,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/d/8/d859de3a-0be1-4e66-b438-1c3d4ee756cd.jpg?1783923896",
+    "normal": "https://cards.scryfall.io/normal/front/d/8/d859de3a-0be1-4e66-b438-1c3d4ee756cd.jpg?1783923896",
+    "art": "https://cards.scryfall.io/art_crop/front/d/8/d859de3a-0be1-4e66-b438-1c3d4ee756cd.jpg?1783923896"
+   },
+   "power": "0",
+   "toughness": "4"
+  },
+  "Thought Vessel": {
+   "name": "Thought Vessel",
+   "id": "6ec6a910-f6d0-4225-8b55-d329dc788c64",
+   "set": "msc",
+   "cn": "222",
+   "mana_cost": "{2}",
+   "cmc": 2.0,
+   "type_line": "Artifact",
+   "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+   "colors": [],
+   "color_identity": [],
+   "keywords": [],
+   "produced_mana": [
+    "C"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1783903209",
+    "normal": "https://cards.scryfall.io/normal/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1783903209",
+    "art": "https://cards.scryfall.io/art_crop/front/6/e/6ec6a910-f6d0-4225-8b55-d329dc788c64.jpg?1783903209"
+   }
+  },
+  "Vault of Champions": {
+   "name": "Vault of Champions",
+   "id": "cafd7db6-b04e-4fa2-bccd-981211132a93",
+   "set": "cmm",
+   "cn": "436",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land",
+   "oracle_text": "This land enters tapped unless you have two or more opponents.\n{T}: Add {W} or {B}.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "W"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "W"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/c/a/cafd7db6-b04e-4fa2-bccd-981211132a93.jpg?1783915582",
+    "normal": "https://cards.scryfall.io/normal/front/c/a/cafd7db6-b04e-4fa2-bccd-981211132a93.jpg?1783915582",
+    "art": "https://cards.scryfall.io/art_crop/front/c/a/cafd7db6-b04e-4fa2-bccd-981211132a93.jpg?1783915582"
+   }
+  },
+  "Watery Grave": {
+   "name": "Watery Grave",
+   "id": "5525d6a6-e532-4047-9da4-bfae7927fecc",
+   "set": "trk",
+   "cn": "306",
+   "mana_cost": "",
+   "cmc": 0.0,
+   "type_line": "Land — Island Swamp",
+   "oracle_text": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped.",
+   "colors": [],
+   "color_identity": [
+    "B",
+    "U"
+   ],
+   "keywords": [],
+   "produced_mana": [
+    "B",
+    "U"
+   ],
+   "legendary": false,
+   "img": {
+    "small": "https://cards.scryfall.io/small/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
+    "normal": "https://cards.scryfall.io/normal/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860",
+    "art": "https://cards.scryfall.io/art_crop/front/5/5/5525d6a6-e532-4047-9da4-bfae7927fecc.jpg?1784036860"
+   }
+  }
+ }
+}
